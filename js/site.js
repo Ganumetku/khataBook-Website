@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }
       const name = form.name.value.trim();
       const message = form.message.value.trim();
-      const subject = encodeURIComponent("Loan Khata: " + name);
+      const subject = encodeURIComponent("Byaj Diary: " + name);
       const body = encodeURIComponent(message);
       window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + subject + "&body=" + body;
     });
