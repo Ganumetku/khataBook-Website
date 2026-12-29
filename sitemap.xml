@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://byajdiary.in/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byajdiary.in/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://byajdiary.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byajdiary.in/"/>
+  </url>
+  <url>
+    <loc>https://byajdiary.in/hi/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byajdiary.in/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://byajdiary.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byajdiary.in/"/>
+  </url>
+  <url>
+    <loc>https://byajdiary.in/about.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byajdiary.in/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://byajdiary.in/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byajdiary.in/about.html"/>
+  </url>
+  <url>
+    <loc>https://byajdiary.in/hi/about.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byajdiary.in/about.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://byajdiary.in/hi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byajdiary.in/about.html"/>
+  </url>
+  <url>
+    <loc>https://byajdiary.in/privacy.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byajdiary.in/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://byajdiary.in/hi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byajdiary.in/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://byajdiary.in/hi/privacy.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byajdiary.in/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://byajdiary.in/hi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byajdiary.in/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://byajdiary.in/terms.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byajdiary.in/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://byajdiary.in/hi/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byajdiary.in/terms.html"/>
+  </url>
+  <url>
+    <loc>https://byajdiary.in/hi/terms.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byajdiary.in/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://byajdiary.in/hi/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byajdiary.in/terms.html"/>
+  </url>
+  <url>
+    <loc>https://byajdiary.in/contact.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byajdiary.in/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://byajdiary.in/hi/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byajdiary.in/contact.html"/>
+  </url>
+  <url>
+    <loc>https://byajdiary.in/hi/contact.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byajdiary.in/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://byajdiary.in/hi/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byajdiary.in/contact.html"/>
+  </url>
+</urlset>

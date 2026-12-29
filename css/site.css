@@ -59,7 +59,7 @@ html[lang="hi"] body {
   font-family: "Noto Sans Devanagari", Outfit, sans-serif;
   line-height: 1.75;
 }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: var(--brand); }
 a:hover { color: var(--brand-light); }
 button, input, textarea { font: inherit; }
@@ -131,7 +131,17 @@ button, input, textarea { font: inherit; }
   padding: 6px 12px;
   cursor: pointer;
 }
-.lang { font-size: 14px; font-weight: 500; }
+.lang,
+.nav a.lang {
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.nav a.lang:hover {
+  background: var(--tint);
+  color: var(--brand);
+}
 .menu-btn { display: none; margin-left: auto; }
 
 .btn {

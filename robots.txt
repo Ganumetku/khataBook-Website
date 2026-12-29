@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://byajdiary.in/sitemap.xml

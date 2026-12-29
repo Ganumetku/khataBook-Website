@@ -1,344 +1,446 @@
 <!DOCTYPE html>
-<html lang="en" data-title-en="Byaj Diary — a private ledger for money you lend" data-title-hi="ब्याज डायरी — अपने दिए पैसे का निजी हिसाब">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Byaj Diary — a private ledger for money you lend</title>
-  <meta name="description" content="Byaj Diary is an offline Android ledger for people who lend their own money. Record the party, the loan, the monthly interest, and what is still pending.">
-  <meta name="theme-color" content="#0B4F5C">
-  <link rel="icon" href="images/logo.png">
-  <link rel="stylesheet" href="css/site.css?v=phone6">
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>Byaj Diary — Offline Interest &amp; Loan Ledger App for Android</title>
+  <meta content="Byaj Diary is a private offline Android ledger for money you lend. Track principal, monthly interest, pending dues, bill photos, WhatsApp receipts, and Drive backup." name="description"/>
+  <meta content="index, follow, max-image-preview:large" name="robots"/>
+  <meta content="#0B4F5C" name="theme-color"/>
+  <link href="https://byajdiary.in/" rel="canonical"/>
+  <link href="https://byajdiary.in/" hreflang="en" rel="alternate"/>
+  <link href="https://byajdiary.in/hi/" hreflang="hi" rel="alternate"/>
+  <link href="https://byajdiary.in/" hreflang="x-default" rel="alternate"/>
+  <meta content="website" property="og:type"/>
+  <meta content="Byaj Diary" property="og:site_name"/>
+  <meta content="en_IN" property="og:locale"/>
+  <meta content="hi_IN" property="og:locale:alternate"/>
+  <meta content="Byaj Diary — Offline Interest &amp; Loan Ledger App for Android" property="og:title"/>
+  <meta content="Byaj Diary is a private offline Android ledger for money you lend. Track principal, monthly interest, pending dues, bill photos, WhatsApp receipts, and Drive backup." property="og:description"/>
+  <meta content="https://byajdiary.in/" property="og:url"/>
+  <meta content="https://byajdiary.in/images/og-cover.png" property="og:image"/>
+  <meta content="1200" property="og:image:width"/>
+  <meta content="630" property="og:image:height"/>
+  <meta content="Byaj Diary offline Android loan and monthly interest ledger app" property="og:image:alt"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="Byaj Diary — Offline Interest &amp; Loan Ledger App for Android" name="twitter:title"/>
+  <meta content="Byaj Diary is a private offline Android ledger for money you lend. Track principal, monthly interest, pending dues, bill photos, WhatsApp receipts, and Drive backup." name="twitter:description"/>
+  <meta content="https://byajdiary.in/images/og-cover.png" name="twitter:image"/>
+  <link href="images/logo.png" rel="icon"/>
+  <link href="images/logo.png" rel="apple-touch-icon"/>
+  <link href="css/site.css?v=seo1" rel="stylesheet"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://byajdiary.in/#website",
+      "url": "https://byajdiary.in/",
+      "name": "Byaj Diary",
+      "alternateName": "ब्याज डायरी",
+      "inLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://byajdiary.in/#app",
+      "name": "Byaj Diary",
+      "alternateName": "ब्याज डायरी",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "hi"
+      ],
+      "url": "https://byajdiary.in/",
+      "description": "Byaj Diary is a private offline Android ledger for money you lend. Track principal, monthly interest, pending dues, bill photos, WhatsApp receipts, and Drive backup.",
+      "image": "https://byajdiary.in/images/og-cover.png",
+      "screenshot": [
+        "https://byajdiary.in/images/screens/en_1_home.png",
+        "https://byajdiary.in/images/screens/en_4_parties.png",
+        "https://byajdiary.in/images/screens/en_7_loan.png",
+        "https://byajdiary.in/images/screens/en_3_collections.png"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://byajdiary.in/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Byaj Diary give loans or move money?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is only a ledger. You already know the person. The app records what you write. It does not lend, collect, or transfer money."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the ledger need the internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The ledger works offline. The internet is needed only if you connect your own Google Drive for backup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is my data stored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On the phone. There is no Byaj Diary account and no Byaj Diary server. A backup file, a Drive copy, a report, or a WhatsApp message can leave the phone only when you choose that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I open the same ledger on another phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if you restore from a backup file or from the Google Drive copy you connected. Without a backup, the record stays on the first phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I forget the PIN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The PIN cannot be looked up. If fingerprint unlock is on, that can open the app. Otherwise the ledger can come back from a backup, and then a new PIN is made. Without a backup, the record on that phone cannot be opened."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I download the app from this page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Download button is on this page. It does not start a download yet, because the Google Play listing is not published. Until that listing is live, this website describes the app."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
-  <a class="skip" href="#main" data-en="Skip to content" data-hi="सीधे लेख पर जाएं">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-row">
-      <a class="brand" href="index.html">
-        <img src="images/logo.png" alt="">
-        <span data-en="Byaj Diary" data-hi="ब्याज डायरी">Byaj Diary</span>
-      </a>
-      <button class="menu-btn" type="button" data-menu aria-expanded="false" data-en="Menu" data-hi="मेनू">Menu</button>
-      <nav class="nav">
-        <a href="index.html" aria-current="page" data-en="Home" data-hi="होम">Home</a>
-        <a href="#features" data-en="Features" data-hi="सुविधाएं">Features</a>
-        <a href="#screens" data-en="Screens" data-hi="स्क्रीन">Screens</a>
-        <a href="#faq" data-en="Questions" data-hi="सवाल">Questions</a>
-        <a href="about.html" data-en="About" data-hi="परिचय">About</a>
-        <a href="privacy.html" data-en="Privacy" data-hi="गोपनीयता">Privacy</a>
-        <a href="contact.html" data-en="Contact" data-hi="संपर्क">Contact</a>
-        <a class="btn btn-brand nav-download" href="#download" data-en="Download" data-hi="डाउनलोड">Download</a>
-        <button class="lang" type="button" data-lang-toggle>हिंदी</button>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero">
-      <div class="wrap">
-        <div class="hero-grid">
-          <div>
-            <p class="kicker" data-en="Android ledger · works offline" data-hi="एंड्रॉइड हिसाब · बिना इंटरनेट">Android ledger · works offline</p>
-            <h1 data-en="Who took the money, and is the interest coming?" data-hi="पैसा किसको दिया, और ब्याज आ रहा है या नहीं?">Who took the money, and is the interest coming?</h1>
-            <p data-en="Byaj Diary is a notebook for people who lend their own money. You write the party, the amount, the monthly interest, and every payment. The phone keeps the running total." data-hi="ब्याज डायरी उन लोगों की कॉपी है जो अपना पैसा उधार देते हैं। आप पार्टी, रकम, महीने का ब्याज और हर भुगतान लिखते हैं। चालू हिसाब फोन रखता है।">Byaj Diary is a notebook for people who lend their own money. You write the party, the amount, the monthly interest, and every payment. The phone keeps the running total.</p>
-            <p data-en="It does not give loans, and it does not move money. The record stays on your phone unless you save a backup yourself." data-hi="यह लोन नहीं देती, और पैसे ट्रांसफर नहीं करती। हिसाब आपके फोन पर रहता है, जब तक आप खुद बैकअप न सेव करें।">It does not give loans, and it does not move money. The record stays on your phone unless you save a backup yourself.</p>
-            <div class="hero-actions">
-              <a class="btn btn-brand" href="#download" data-en="Download" data-hi="डाउनलोड">Download</a>
-              <a class="btn btn-line" href="#screens" data-en="See the screens" data-hi="स्क्रीन देखें">See the screens</a>
-            </div>
-          </div>
-          <div class="hero-stage">
-            <div class="phones">
-              <div class="phone side">
-                <img data-screen="4_parties" src="images/screens/en_4_parties.png" alt="Parties list with sample names" data-en-alt="Parties list with sample names" data-hi-alt="पार्टी सूची, नमूना नाम">
-              </div>
-              <div class="phone">
-                <img data-screen="1_home" src="images/screens/en_1_home.png" alt="Home screen with this month's profit" data-en-alt="Home screen with this month's profit" data-hi-alt="होम स्क्रीन, इस महीने का मुनाफा">
-              </div>
-            </div>
-            <p class="sample-chip" data-en="Sample records, not real borrowers" data-hi="नमूना हिसाब, असली उधार नहीं">Sample records, not real borrowers</p>
-          </div>
-        </div>
-        <div class="facts">
-          <div class="fact">
-            <strong data-en="Works offline" data-hi="बिना इंटरनेट">Works offline</strong>
-            <span data-en="The ledger itself does not need a network." data-hi="हिसाब के लिए नेटवर्क नहीं चाहिए।">The ledger itself does not need a network.</span>
-          </div>
-          <div class="fact">
-            <strong data-en="Hindi and English" data-hi="हिंदी और अंग्रेजी">Hindi and English</strong>
-            <span data-en="The app and this site can switch language." data-hi="ऐप और यह साइट दोनों भाषा बदल सकते हैं।">The app and this site can switch language.</span>
-          </div>
-          <div class="fact">
-            <strong data-en="PIN lock" data-hi="PIN ताला">PIN lock</strong>
-            <span data-en="A 4-digit PIN, and fingerprint if the phone has it." data-hi="4 अंकों का PIN, और फोन में हो तो फिंगरप्रिंट।">A 4-digit PIN, and fingerprint if the phone has it.</span>
-          </div>
-          <div class="fact">
-            <strong data-en="No Byaj Diary server" data-hi="ब्याज डायरी का सर्वर नहीं">No Byaj Diary server</strong>
-            <span data-en="There is no account to create on our side." data-hi="हमारी तरफ कोई खाता नहीं बनाना है।">There is no account to create on our side.</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="features">
-      <div class="wrap">
-        <p class="eyebrow" data-en="What you can do" data-hi="क्या कर सकते हैं">What you can do</p>
-        <h2 data-en="A clear book for every loan" data-hi="हर लोन का साफ हिसाब">A clear book for every loan</h2>
-        <p class="lead" data-en="The work is the same as a careful diary. The app keeps the totals, the due dates, and the unpaid months in one place." data-hi="काम वही है जो सावधानी से लिखी डायरी करती है। जोड़, तारीखें, और बाकी महीने ऐप एक जगह रखता है।">The work is the same as a careful diary. The app keeps the totals, the due dates, and the unpaid months in one place.</p>
-        <div class="cards">
-          <article class="card">
-            <div class="icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.8"/><path d="M4 18c.6-3 2.6-4.5 5-4.5S13.4 15 14 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="17" cy="9" r="2.2" stroke="currentColor" stroke-width="1.8"/><path d="M16.2 14.2c1.8.3 3.2 1.5 3.8 3.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            </div>
-            <h3 data-en="Parties" data-hi="पार्टी">Parties</h3>
-            <p data-en="Add the people you have lent to. Search by name or mobile. The same mobile is not saved twice." data-hi="जिनको पैसा दिया है, उन्हें जोड़ें। नाम या मोबाइल से खोजें। एक ही मोबाइल दो बार सेव नहीं होता।">Add the people you have lent to. Search by name or mobile. The same mobile is not saved twice.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 9h8M8 13h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            </div>
-            <h3 data-en="Loans" data-hi="लोन">Loans</h3>
-            <p data-en="Write the amount, the date, and monthly interest as a percent or a fixed rupee amount." data-hi="रकम, तारीख, और महीने का ब्याज लिखें — प्रतिशत या तय रुपये।">Write the amount, the date, and monthly interest as a percent or a fixed rupee amount.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            </div>
-            <h3 data-en="Due and pending" data-hi="देय और बाकी">Due and pending</h3>
-            <p data-en="Collections shows who is late, and whose interest is still coming this month." data-hi="वसूली दिखाती है कौन लेट है, और इस महीने किसका ब्याज अभी आना है।">Collections shows who is late, and whose interest is still coming this month.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 7h14v10H8l-3 3V7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-            </div>
-            <h3 data-en="Reminders you send" data-hi="याद, जिसे आप भेजें">Reminders you send</h3>
-            <p data-en="A polite WhatsApp note is prepared. Nothing is sent until you tap Send." data-hi="विनम्र WhatsApp संदेश तैयार होता है। Send दबाने से पहले कुछ नहीं जाता।">A polite WhatsApp note is prepared. Nothing is sent until you tap Send.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 4h10v16l-5-3-5 3V4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-            </div>
-            <h3 data-en="Receipts" data-hi="रसीद">Receipts</h3>
-            <p data-en="After a payment is saved, a receipt is ready: what came in, and what is still pending." data-hi="भुगतान सेव होने के बाद रसीद तैयार होती है: क्या मिला, और क्या बाकी है।">After a payment is saved, a receipt is ready: what came in, and what is still pending.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 19V9l7-5 7 5v10H5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 19v-6h4v6" stroke="currentColor" stroke-width="1.8"/></svg>
-            </div>
-            <h3 data-en="This month's profit" data-hi="इस महीने का मुनाफा">This month's profit</h3>
-            <p data-en="Profit is interest actually received. A pending month is not counted as profit." data-hi="मुनाफा असल में मिला ब्याज है। बाकी महीना मुनाफे में नहीं गिना जाता।">Profit is interest actually received. A pending month is not counted as profit.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 4h9l3 3v13H6V4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12h6M9 16h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            </div>
-            <h3 data-en="Reports" data-hi="रिपोर्ट">Reports</h3>
-            <p data-en="Download a PDF or spreadsheet for a month, a year, or dates you choose." data-hi="महीने, साल, या चुनी तारीखों की PDF या स्प्रेडशीट डाउनलोड करें।">Download a PDF or spreadsheet for a month, a year, or dates you choose.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 4v10M8 10l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 18h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            </div>
-            <h3 data-en="Backup" data-hi="बैकअप">Backup</h3>
-            <p data-en="Save a backup file, or keep a copy on your own Google Drive. The previous copy is kept too." data-hi="बैकअप फाइल सेव करें, या अपने Google Drive पर कॉपी रखें। पिछली कॉपी भी रहती है।">Save a backup file, or keep a copy on your own Google Drive. The previous copy is kept too.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt" id="screens">
-      <div class="wrap">
-        <p class="eyebrow" data-en="Inside the app" data-hi="ऐप के अंदर">Inside the app</p>
-        <h2 data-en="The screens you will open every day" data-hi="रोज खुलने वाली स्क्रीन">The screens you will open every day</h2>
-        <p class="lead" data-en="Home shows the month. Parties holds the people. Collections shows who still has to pay. Account keeps the backup and the PIN." data-hi="होम पर महीना दिखता है। पार्टी में लोग रहते हैं। वसूली में दिखता है किसे अभी देना है। अकाउंट में बैकअप और PIN रहता है।">Home shows the month. Parties holds the people. Collections shows who still has to pay. Account keeps the backup and the PIN.</p>
-
-        <div class="split">
-          <div class="phone">
-            <img data-screen="7_loan" src="images/screens/en_7_loan.png" alt="One loan, with pending interest and transactions" data-en-alt="One loan, with pending interest and transactions" data-hi-alt="एक लोन, बाकी ब्याज और लेन-देन">
-          </div>
-          <div>
-            <h3 data-en="One loan, written in full" data-hi="एक लोन, पूरा लिखा हुआ">One loan, written in full</h3>
-            <p data-en="Open a party and you see the principal still outstanding, the interest still pending, and each month that was not fully paid. Money received and money given are separate buttons, so a repayment is not mixed up with a fresh loan." data-hi="पार्टी खोलें तो बाकी मूलधन, बाकी ब्याज, और अधूरा महीना दिखता है। पैसे मिले और पैसे दिए अलग बटन हैं, ताकि वापसी और नया लोन आपस में न मिलें।">Open a party and you see the principal still outstanding, the interest still pending, and each month that was not fully paid. Money received and money given are separate buttons, so a repayment is not mixed up with a fresh loan.</p>
-            <p data-en="Interest can be a percent each month, or a fixed rupee amount. The due day is the day you chose when the loan was written." data-hi="ब्याज हर महीने प्रतिशत हो सकता है, या तय रुपये। ब्याज की तारीख वही रहती है जो लोन लिखते समय चुनी थी।">Interest can be a percent each month, or a fixed rupee amount. The due day is the day you chose when the loan was written.</p>
-            <p class="caption" data-en="Loan page, sample record." data-hi="लोन पेज, नमूना हिसाब।">Loan page, sample record.</p>
-          </div>
-        </div>
-
-        <div class="split reverse">
-          <div>
-            <h3 data-en="Who is late, and who is due soon" data-hi="कौन लेट है, और किसकी तारीख पास है">Who is late, and who is due soon</h3>
-            <p data-en="Collections has two lists. Pending is interest whose date has passed. Upcoming is interest still due this month. From a row you can call, or open WhatsApp." data-hi="वसूली में दो सूचियां हैं। बाकी वह ब्याज है जिसकी तारीख निकल चुकी है। आने वाला इस महीने का बाकी ब्याज है। पंक्ति से कॉल कर सकते हैं, या WhatsApp खोल सकते हैं।">Collections has two lists. Pending is interest whose date has passed. Upcoming is interest still due this month. From a row you can call, or open WhatsApp.</p>
-            <p data-en="On an upcoming payment, the chat button prepares a short, polite note with the amount and the date. You read it before it is sent." data-hi="आने वाले भुगतान पर चैट बटन रकम और तारीख वाला छोटा, विनम्र संदेश बनाता है। भेजने से पहले आप उसे पढ़ लेते हैं।">On an upcoming payment, the chat button prepares a short, polite note with the amount and the date. You read it before it is sent.</p>
-          </div>
-          <div class="phone">
-            <img data-screen="3_collections" src="images/screens/en_3_collections.png" alt="Collections list with one pending interest payment" data-en-alt="Collections list with one pending interest payment" data-hi-alt="वसूली सूची, एक बाकी ब्याज">
-          </div>
-        </div>
-
-        <div class="split">
-          <div class="phone">
-            <img data-screen="18_reminder" src="images/screens/en_18_reminder.png" alt="Reminder message ready to send on WhatsApp" data-en-alt="Reminder message ready to send on WhatsApp" data-hi-alt="WhatsApp पर भेजने के लिए तैयार याद">
-          </div>
-          <div>
-            <h3 data-en="A reminder you can check" data-hi="याद दिलाने का संदेश, जिसे आप देख सकते हैं">A reminder you can check</h3>
-            <p data-en="The message names the person, the interest amount, how many days are left, and the due date. Hindi and English are both available. Nothing is sent until you tap Send." data-hi="संदेश में व्यक्ति का नाम, ब्याज की रकम, कितने दिन बाकी हैं, और तारीख होती है। हिंदी और अंग्रेजी दोनों हैं। Send दबाने से पहले कुछ नहीं जाता।">The message names the person, the interest amount, how many days are left, and the due date. Hindi and English are both available. Nothing is sent until you tap Send.</p>
-            <p data-en="After you save a payment, a receipt is ready in the same way: what came in, and what is still pending on that loan." data-hi="भुगतान सेव करने के बाद उसी तरह रसीद तैयार होती है: क्या मिला, और उस लोन पर अब क्या बाकी है।">After you save a payment, a receipt is ready in the same way: what came in, and what is still pending on that loan.</p>
-          </div>
-        </div>
-
-        <div class="split reverse">
-          <div>
-            <h3 data-en="Backup stays in your hands" data-hi="बैकअप आपके हाथ में रहता है">Backup stays in your hands</h3>
-            <p data-en="Take a backup file and keep it off the phone. You can also connect your own Google Drive. The app saves the ledger there after a change, and keeps the previous copy as well." data-hi="बैकअप फाइल लें और उसे फोन से बाहर रखें। अपना Google Drive भी जोड़ सकते हैं। बदलाव के बाद ऐप हिसाब वहां सेव करता है, और पिछली कॉपी भी रखता है।">Take a backup file and keep it off the phone. You can also connect your own Google Drive. The app saves the ledger there after a change, and keeps the previous copy as well.</p>
-            <p data-en="A PDF or spreadsheet report can be downloaded for a month, a year, or dates you choose. Past profit can be opened for last month, last year, or two years ago." data-hi="PDF या Excel वाली रिपोर्ट महीने, साल, या चुनी तारीखों की डाउनलोड हो सकती है। पिछला मुनाफा पिछले महीने, पिछले साल, या दो साल पहले का खुल सकता है।">A PDF or spreadsheet report can be downloaded for a month, a year, or dates you choose. Past profit can be opened for last month, last year, or two years ago.</p>
-          </div>
-          <div class="phone">
-            <img data-screen="2_account" src="images/screens/en_2_account.png" alt="Account screen with backup and report" data-en-alt="Account screen with backup and report" data-hi-alt="अकाउंट स्क्रीन, बैकअप और रिपोर्ट">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="gallery">
-      <div class="wrap">
-        <p class="eyebrow" data-en="More screens" data-hi="और स्क्रीन">More screens</p>
-        <h2 data-en="Sample screens from the app" data-hi="ऐप की नमूना स्क्रीन">Sample screens from the app</h2>
-        <p class="lead" data-en="These pictures use sample names and amounts so the pages can be shown without anyone's real ledger. Slide sideways to see more." data-hi="इन तस्वीरों पर नमूना नाम और रकम हैं, ताकि किसी का असली हिसाब दिखाए बिना पेज दिखाए जा सकें। और देखने के लिए बगल में सरकाएं।">These pictures use sample names and amounts so the pages can be shown without anyone's real ledger. Slide sideways to see more.</p>
-        <div class="gallery">
-          <figure class="shot">
-            <div class="phone"><img data-screen="0_pin" src="images/screens/en_0_pin.png" alt="PIN lock screen" data-en-alt="PIN lock screen" data-hi-alt="PIN ताला स्क्रीन"></div>
-            <figcaption class="shot-label" data-en="PIN lock" data-hi="PIN ताला">PIN lock</figcaption>
-          </figure>
-          <figure class="shot">
-            <div class="phone"><img data-screen="4_parties" src="images/screens/en_4_parties.png" alt="Parties list" data-en-alt="Parties list" data-hi-alt="पार्टी सूची"></div>
-            <figcaption class="shot-label" data-en="Parties" data-hi="पार्टी">Parties</figcaption>
-          </figure>
-          <figure class="shot">
-            <div class="phone"><img data-screen="5_party" src="images/screens/en_5_party.png" alt="One party and their loans" data-en-alt="One party and their loans" data-hi-alt="एक पार्टी और उसके लोन"></div>
-            <figcaption class="shot-label" data-en="One party" data-hi="एक पार्टी">One party</figcaption>
-          </figure>
-          <figure class="shot">
-            <div class="phone"><img data-screen="8_money_received" src="images/screens/en_8_money_received.png" alt="Recording money received" data-en-alt="Recording money received" data-hi-alt="पैसे मिले, दर्ज करना"></div>
-            <figcaption class="shot-label" data-en="Money received" data-hi="पैसे मिले">Money received</figcaption>
-          </figure>
-          <figure class="shot">
-            <div class="phone"><img data-screen="17_upcoming" src="images/screens/en_17_upcoming.png" alt="Upcoming interest this month" data-en-alt="Upcoming interest this month" data-hi-alt="इस महीने आने वाला ब्याज"></div>
-            <figcaption class="shot-label" data-en="Upcoming" data-hi="आने वाला">Upcoming</figcaption>
-          </figure>
-          <figure class="shot">
-            <div class="phone"><img data-screen="9_report" src="images/screens/en_9_report.png" alt="Report download screen" data-en-alt="Report download screen" data-hi-alt="रिपोर्ट डाउनलोड स्क्रीन"></div>
-            <figcaption class="shot-label" data-en="Report" data-hi="रिपोर्ट">Report</figcaption>
-          </figure>
-          <figure class="shot">
-            <div class="phone"><img data-screen="10_profit_month" src="images/screens/en_10_profit_month.png" alt="Past profit for a month" data-en-alt="Past profit for a month" data-hi-alt="एक महीने का पिछला मुनाफा"></div>
-            <figcaption class="shot-label" data-en="Past profit" data-hi="पिछला मुनाफा">Past profit</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt" id="faq">
-      <div class="wrap">
-        <p class="eyebrow" data-en="Common questions" data-hi="आम सवाल">Common questions</p>
-        <h2 data-en="Before you keep the book on the phone" data-hi="फोन पर हिसाब रखने से पहले">Before you keep the book on the phone</h2>
-        <div class="faq">
-          <details>
-            <summary data-en="Does Byaj Diary give loans or move money?" data-hi="क्या ब्याज डायरी लोन देती है या पैसे भेजती है?">Does Byaj Diary give loans or move money?</summary>
-            <p data-en="No. It is only a ledger. You already know the person. The app records what you write. It does not lend, collect, or transfer money." data-hi="नहीं। यह सिर्फ हिसाब है। व्यक्ति को आप पहले से जानते हैं। ऐप वही लिखता है जो आप दर्ज करते हैं। यह लोन नहीं देता, वसूली नहीं करता, और पैसे ट्रांसफर नहीं करता।">No. It is only a ledger. You already know the person. The app records what you write. It does not lend, collect, or transfer money.</p>
-          </details>
-          <details>
-            <summary data-en="Does the ledger need the internet?" data-hi="क्या हिसाब के लिए इंटरनेट चाहिए?">Does the ledger need the internet?</summary>
-            <p data-en="The ledger works offline. The internet is needed only if you connect your own Google Drive for backup." data-hi="हिसाब बिना इंटरनेट चलता है। इंटरनेट तभी चाहिए जब आप बैकअप के लिए अपना Google Drive जोड़ें।">The ledger works offline. The internet is needed only if you connect your own Google Drive for backup.</p>
-          </details>
-          <details>
-            <summary data-en="Where is my data stored?" data-hi="मेरा डेटा कहां रहता है?">Where is my data stored?</summary>
-            <p data-en="On the phone. There is no Byaj Diary account and no Byaj Diary server. A backup file, a Drive copy, a report, or a WhatsApp message can leave the phone only when you choose that." data-hi="फोन पर। ब्याज डायरी का कोई खाता नहीं है, और ब्याज डायरी का कोई सर्वर नहीं है। बैकअप फाइल, Drive कॉपी, रिपोर्ट, या WhatsApp संदेश तभी फोन से बाहर जाता है जब आप वह चुनें।">On the phone. There is no Byaj Diary account and no Byaj Diary server. A backup file, a Drive copy, a report, or a WhatsApp message can leave the phone only when you choose that.</p>
-          </details>
-          <details>
-            <summary data-en="Can I open the same ledger on another phone?" data-hi="क्या यही हिसाब दूसरे फोन पर खुल सकता है?">Can I open the same ledger on another phone?</summary>
-            <p data-en="Yes, if you restore from a backup file or from the Google Drive copy you connected. Without a backup, the record stays on the first phone." data-hi="हां, अगर आप बैकअप फाइल से, या जोड़े गए Google Drive की कॉपी से रिस्टोर करें। बैकअप न हो तो रिकॉर्ड पहले फोन पर ही रहता है।">Yes, if you restore from a backup file or from the Google Drive copy you connected. Without a backup, the record stays on the first phone.</p>
-          </details>
-          <details>
-            <summary data-en="What if I forget the PIN?" data-hi="PIN भूल जाऊं तो?">What if I forget the PIN?</summary>
-            <p data-en="The PIN cannot be looked up. If fingerprint unlock is on, that can open the app. Otherwise the ledger can come back from a backup, and then a new PIN is made. Without a backup, the record on that phone cannot be opened." data-hi="PIN देखा नहीं जा सकता। फिंगरप्रिंट अनलॉक चालू हो तो उससे ऐप खुल सकता है। वरना हिसाब बैकअप से वापस आ सकता है, और फिर नया PIN बनता है। बैकअप न हो तो उस फोन का हिसाब नहीं खुलता।">The PIN cannot be looked up. If fingerprint unlock is on, that can open the app. Otherwise the ledger can come back from a backup, and then a new PIN is made. Without a backup, the record on that phone cannot be opened.</p>
-          </details>
-          <details>
-            <summary data-en="Can I download the app from this page?" data-hi="क्या इस पेज से ऐप डाउनलोड हो सकता है?">Can I download the app from this page?</summary>
-            <p data-en="The Download button is on this page. It does not start a download yet, because the Google Play listing is not published. Until that listing is live, this website describes the app." data-hi="डाउनलोड बटन इस पेज पर है। यह अभी डाउनलोड शुरू नहीं करता, क्योंकि Google Play लिस्टिंग प्रकाशित नहीं हुई है। जब तक वह लिस्टिंग न आए, यह वेबसाइट ऐप का वर्णन करती है।">The Download button is on this page. It does not start a download yet, because the Google Play listing is not published. Until that listing is live, this website describes the app.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <article class="article" id="article">
-      <div class="article-inner">
-        <h2 data-en="A ledger for money you have already lent" data-hi="जो पैसा आप दे चुके हैं, उसका हिसाब">A ledger for money you have already lent</h2>
-        <p data-en="Many people lend to someone they know: a relative, a neighbour, a person from the shop. The amount is written in a diary, or remembered. After a few months the diary has the loan, but not a clear answer to three questions. How much principal is still out? Did this month's interest come? What did last year actually bring in?" data-hi="बहुत लोग जान-पहचान वाले को पैसा देते हैं: रिश्तेदार, पड़ोसी, दुकान वाला। रकम डायरी में लिखी जाती है, या याद रखी जाती है। कुछ महीनों बाद डायरी में लोन तो होता है, पर तीन सवाल साफ नहीं होते। कितना मूलधन अभी बाहर है? इस महीने का ब्याज आया या नहीं? पिछले साल असल में कितना आया?">Many people lend to someone they know: a relative, a neighbour, a person from the shop. The amount is written in a diary, or remembered. After a few months the diary has the loan, but not a clear answer to three questions. How much principal is still out? Did this month's interest come? What did last year actually bring in?</p>
-        <p data-en="Byaj Diary is built for that diary. It is not a bank, and it is not a place to find borrowers. You already know the person. The app only keeps the account straight." data-hi="ब्याज डायरी उसी हिसाब के लिए बनी है। यह बैंक नहीं है, और उधार लेने वाले ढूंढने की जगह नहीं है। व्यक्ति को आप पहले से जानते हैं। ऐप सिर्फ हिसाब सीधा रखता है।">Byaj Diary is built for that diary. It is not a bank, and it is not a place to find borrowers. You already know the person. The app only keeps the account straight.</p>
-
-        <h3 data-en="How a loan is written" data-hi="लोन कैसे लिखा जाता है">How a loan is written</h3>
-        <p data-en="First add the party. Then open that party and add the loan: the amount, the date the money was given, and the interest. Interest is monthly. You can enter a rate, such as 2 percent a month, or a fixed amount, such as ₹2,000 a month. You also set the day of the month on which interest is due." data-hi="पहले पार्टी जोड़ें। फिर उस पार्टी को खोलकर लोन जोड़ें: रकम, पैसा देने की तारीख, और ब्याज। ब्याज महीने का होता है। दर डाल सकते हैं, जैसे 2 प्रतिशत महीना, या तय रकम, जैसे ₹2,000 महीना। महीने का वह दिन भी चुनते हैं जिस दिन ब्याज देना है।">First add the party. Then open that party and add the loan: the amount, the date the money was given, and the interest. Interest is monthly. You can enter a rate, such as 2 percent a month, or a fixed amount, such as ₹2,000 a month. You also set the day of the month on which interest is due.</p>
-        <p data-en="If more money is given later, that is written as money given, and the principal goes up from that date. If part of the principal comes back, that is written as principal returned. Interest received is a separate entry, so profit is not mixed with the return of your own money." data-hi="बाद में और पैसा दिया जाए तो वह 'पैसे दिए' में लिखा जाता है, और उस तारीख से मूलधन बढ़ता है। मूलधन का हिस्सा वापस आए तो वह 'मूलधन वापस' में लिखा जाता है। मिला ब्याज अलग लिखा जाता है, ताकि मुनाफा अपने पैसे की वापसी से न मिले।">If more money is given later, that is written as money given, and the principal goes up from that date. If part of the principal comes back, that is written as principal returned. Interest received is a separate entry, so profit is not mixed with the return of your own money.</p>
-
-        <h3 data-en="What “pending” means" data-hi="“बाकी” का मतलब">What “pending” means</h3>
-        <p data-en="Each month has a due date. Until that date, the interest of the running month is shown as not due yet. On the due date it becomes pending if it has not been received. If ₹500 of a ₹2,000 month has come in, the loan page shows that ₹1,500 is still open for that month." data-hi="हर महीने की एक तारीख होती है। उस तारीख तक चालू महीने का ब्याज 'अभी देय नहीं' दिखता है। तारीख पर, अगर मिला नहीं, तो वह बाकी हो जाता है। ₹2,000 के महीने में ₹500 आ गए हों, तो लोन पेज दिखाता है कि उस महीने के ₹1,500 अभी बाकी हैं।">Each month has a due date. Until that date, the interest of the running month is shown as not due yet. On the due date it becomes pending if it has not been received. If ₹500 of a ₹2,000 month has come in, the loan page shows that ₹1,500 is still open for that month.</p>
-        <p data-en="When a payment covers more than one unpaid month, the oldest unpaid month is settled first. That is the same order a careful diary would use." data-hi="जब एक भुगतान एक से ज्यादा बाकी महीनों को ढकता है, तो सबसे पुराना बाकी महीना पहले चुकता होता है। सावधानी से लिखी डायरी भी यही क्रम रखती है।">When a payment covers more than one unpaid month, the oldest unpaid month is settled first. That is the same order a careful diary would use.</p>
-
-        <h3 data-en="The morning interest is due" data-hi="जिस सुबह ब्याज देना हो">The morning interest is due</h3>
-        <p data-en="If you allow notifications, the phone can remind you at 9 in the morning on the due date. The notice names the party and the amount. The reminder can be turned off in Account." data-hi="अगर आप सूचना की अनुमति दें, तो ब्याज की तारीख की सुबह 9 बजे फोन याद दिला सकता है। सूचना में पार्टी और रकम होती है। याद दिलाना अकाउंट से बंद किया जा सकता है।">If you allow notifications, the phone can remind you at 9 in the morning on the due date. The notice names the party and the amount. The reminder can be turned off in Account.</p>
-        <p data-en="A WhatsApp note is different. The app prepares the words. You decide whether to send them. The note for an upcoming payment is polite, and it talks about interest, not about collecting the principal." data-hi="WhatsApp का संदेश अलग है। ऐप शब्द तैयार करता है। भेजना है या नहीं, यह आप तय करते हैं। आने वाले भुगतान का संदेश विनम्र होता है, और उसमें ब्याज की बात होती है, मूलधन वसूलने की नहीं।">A WhatsApp note is different. The app prepares the words. You decide whether to send them. The note for an upcoming payment is polite, and it talks about interest, not about collecting the principal.</p>
-
-        <h3 data-en="Where the record lives" data-hi="हिसाब कहां रहता है">Where the record lives</h3>
-        <p data-en="The ledger is stored on the phone. There is no Byaj Diary account and no Byaj Diary server. The app needs the internet only when you connect Google Drive, and only for that backup." data-hi="हिसाब फोन पर रहता है। ब्याज डायरी का कोई खाता नहीं है, और ब्याज डायरी का कोई सर्वर नहीं है। इंटरनेट तभी चाहिए जब आप Google Drive जोड़ें, और वह भी सिर्फ उस बैकअप के लिए।">The ledger is stored on the phone. There is no Byaj Diary account and no Byaj Diary server. The app needs the internet only when you connect Google Drive, and only for that backup.</p>
-        <p data-en="A PIN locks the app. If the PIN is forgotten, it cannot be looked up, because nobody else holds it. The ledger can come back from a backup file or from the Drive copy, and then a new PIN is made. Without a backup, a forgotten PIN means the record on that phone cannot be opened." data-hi="PIN ऐप बंद रखता है। PIN भूल जाएं तो उसे देखा नहीं जा सकता, क्योंकि वह किसी और के पास नहीं है। हिसाब बैकअप फाइल या Drive की कॉपी से वापस आ सकता है, और फिर नया PIN बनता है। बैकअप न हो, तो PIN भूलने पर उस फोन का हिसाब नहीं खुलता।">A PIN locks the app. If the PIN is forgotten, it cannot be looked up, because nobody else holds it. The ledger can come back from a backup file or from the Drive copy, and then a new PIN is made. Without a backup, a forgotten PIN means the record on that phone cannot be opened.</p>
-        <p data-en="Keep a backup outside the phone. A lost phone, or a phone that stops working, should not be the only copy of who owes what." data-hi="बैकअप फोन के बाहर रखें। फोन खो जाए, या फोन बंद हो जाए, तो किसका कितना बाकी है इसकी इकलौती कॉपी नहीं रहनी चाहिए।">Keep a backup outside the phone. A lost phone, or a phone that stops working, should not be the only copy of who owes what.</p>
-
-        <h3 data-en="What this app will not do" data-hi="यह ऐप क्या नहीं करेगा">What this app will not do</h3>
-        <p data-en="It will not send money, collect money, or check a bank account. It will not decide whether a loan is allowed. It will not file a complaint or speak to the borrower unless you choose to send the message yourself. The figures are only as correct as the entries you write." data-hi="यह पैसे नहीं भेजेगा, पैसे नहीं वसूलेगा, और बैंक खाता नहीं देखेगा। यह तय नहीं करेगा कि कोई लोन सही है या नहीं। यह शिकायत नहीं करेगा, और उधार लेने वाले से बात नहीं करेगा, जब तक आप खुद संदेश न भेजें। आंकड़े उतने ही सही हैं जितनी एंट्री आप लिखते हैं।">It will not send money, collect money, or check a bank account. It will not decide whether a loan is allowed. It will not file a complaint or speak to the borrower unless you choose to send the message yourself. The figures are only as correct as the entries you write.</p>
-        <p data-en="The app is being prepared for Google Play. Until a store listing is published, the Download button on this page explains that status. It does not open a store link or a file." data-hi="ऐप Google Play के लिए तैयार किया जा रहा है। जब तक स्टोर लिस्टिंग न आए, इस पेज का डाउनलोड बटन यही बताता है। वह स्टोर लिंक या फाइल नहीं खोलता।">The app is being prepared for Google Play. Until a store listing is published, the Download button on this page explains that status. It does not open a store link or a file.</p>
-      </div>
-    </article>
-
-    <section class="download-band" id="download">
-      <div class="wrap download-card">
-        <p class="eyebrow" data-en="Android app" data-hi="एंड्रॉइड ऐप">Android app</p>
-        <h2 data-en="Download Byaj Diary" data-hi="ब्याज डायरी डाउनलोड करें">Download Byaj Diary</h2>
-        <p data-en="The app is being prepared for Google Play. The listing is not published yet, so this button does not download a file and does not open the store." data-hi="ऐप Google Play के लिए तैयार किया जा रहा है। लिस्टिंग अभी प्रकाशित नहीं हुई है, इसलिए यह बटन फाइल डाउनलोड नहीं करता और स्टोर नहीं खोलता।">The app is being prepared for Google Play. The listing is not published yet, so this button does not download a file and does not open the store.</p>
-        <a class="btn btn-brand" href="#download" data-en="Download" data-hi="डाउनलोड">Download</a>
-      </div>
-    </section>
-
-    <section class="cta-band">
-      <div class="wrap">
-        <h2 data-en="Read the privacy note before the store listing" data-hi="स्टोर लिस्टिंग से पहले गोपनीयता पढ़ें">Read the privacy note before the store listing</h2>
-        <p data-en="The ledger stays on the phone unless you save a backup, share a report, or send a message yourself." data-hi="हिसाब फोन पर रहता है, जब तक आप खुद बैकअप न सेव करें, रिपोर्ट न शेयर करें, या संदेश न भेजें।">The ledger stays on the phone unless you save a backup, share a report, or send a message yourself.</p>
-        <div class="hero-actions">
-          <a class="btn btn-amber" href="#download" data-en="Download" data-hi="डाउनलोड">Download</a>
-          <a class="btn btn-line btn-on-brand" href="privacy.html" data-en="Open Privacy" data-hi="गोपनीयता खोलें">Open Privacy</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <strong data-en="Byaj Diary" data-hi="ब्याज डायरी">Byaj Diary</strong>
-          <p data-en="A private ledger for money you lend. It does not give loans or move money." data-hi="अपने दिए पैसे का निजी हिसाब। यह लोन नहीं देता और पैसे ट्रांसफर नहीं करता।">A private ledger for money you lend. It does not give loans or move money.</p>
-        </div>
-        <div>
-          <a href="index.html" data-en="Home" data-hi="होम">Home</a>
-          <a href="about.html" data-en="About" data-hi="परिचय">About</a>
-          <a href="contact.html" data-en="Contact" data-hi="संपर्क">Contact</a>
-        </div>
-        <div>
-          <a href="privacy.html" data-en="Privacy" data-hi="गोपनीयता">Privacy</a>
-          <a href="terms.html" data-en="Terms" data-hi="नियम">Terms</a>
-        </div>
-      </div>
-      <p class="footer-copy" data-en="Screens on this website use sample records." data-hi="इस वेबसाइट की स्क्रीन पर नमूना हिसाब है।">Screens on this website use sample records.</p>
-    </div>
-  </footer>
-  <script src="js/site.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-row">
+<a class="brand" href="./">
+<img alt="" height="38" src="images/logo.png" width="38"/>
+<span>Byaj Diary</span>
+</a>
+<button aria-expanded="false" class="menu-btn" data-menu="" type="button">Menu</button>
+<nav class="nav">
+<a aria-current="page" href="./">Home</a>
+<a href="#features">Features</a>
+<a href="#screens">Screens</a>
+<a href="#faq">Questions</a>
+<a href="about.html">About</a>
+<a href="privacy.html">Privacy</a>
+<a href="contact.html">Contact</a>
+<a class="btn btn-brand nav-download" href="#download">Download</a>
+<a class="lang" href="hi/" hreflang="hi" lang="hi">हिंदी</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<div class="hero-grid">
+<div>
+<p class="kicker">Android ledger · works offline</p>
+<h1>Who took the money, and is the interest coming?</h1>
+<p>Byaj Diary is a notebook for people who lend their own money. You write the party, the amount, the monthly interest, and every payment. The phone keeps the running total.</p>
+<p>It does not give loans, and it does not move money. The record stays on your phone unless you save a backup yourself.</p>
+<div class="hero-actions">
+<a class="btn btn-brand" href="#download">Download</a>
+<a class="btn btn-line" href="#screens">See the screens</a>
+</div>
+</div>
+<div class="hero-stage">
+<div class="phones">
+<div class="phone side">
+<img alt="Parties list with sample names" decoding="async" height="2280" src="images/screens/en_4_parties.png" width="1080"/>
+</div>
+<div class="phone">
+<img alt="Home screen with this month's profit" fetchpriority="high" height="2280" src="images/screens/en_1_home.png" width="1080"/>
+</div>
+</div>
+<p class="sample-chip">Sample records, not real borrowers</p>
+</div>
+</div>
+<div class="facts">
+<div class="fact">
+<strong>Works offline</strong>
+<span>The ledger itself does not need a network.</span>
+</div>
+<div class="fact">
+<strong>Hindi and English</strong>
+<span>The app and this site can switch language.</span>
+</div>
+<div class="fact">
+<strong>PIN lock</strong>
+<span>A 4-digit PIN, and fingerprint if the phone has it.</span>
+</div>
+<div class="fact">
+<strong>No Byaj Diary server</strong>
+<span>There is no account to create on our side.</span>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="features">
+<div class="wrap">
+<p class="eyebrow">What you can do</p>
+<h2>A clear book for every loan</h2>
+<p class="lead">The work is the same as a careful diary. The app keeps the totals, the due dates, and the unpaid months in one place.</p>
+<div class="cards">
+<article class="card">
+<div aria-hidden="true" class="icon">
+<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.8"></circle><path d="M4 18c.6-3 2.6-4.5 5-4.5S13.4 15 14 18" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path><circle cx="17" cy="9" r="2.2" stroke="currentColor" stroke-width="1.8"></circle><path d="M16.2 14.2c1.8.3 3.2 1.5 3.8 3.8" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
+</div>
+<h3>Parties</h3>
+<p>Add the people you have lent to. Search by name or mobile. The same mobile is not saved twice.</p>
+</article>
+<article class="card">
+<div aria-hidden="true" class="icon">
+<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><rect height="14" rx="2" stroke="currentColor" stroke-width="1.8" width="16" x="4" y="5"></rect><path d="M8 9h8M8 13h5" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
+</div>
+<h3>Loans</h3>
+<p>Write the amount, the date, and monthly interest as a percent or a fixed rupee amount.</p>
+</article>
+<article class="card">
+<div aria-hidden="true" class="icon">
+<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"></circle><path d="M12 8v5l3 2" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
+</div>
+<h3>Due and pending</h3>
+<p>Collections shows who is late, and whose interest is still coming this month.</p>
+</article>
+<article class="card">
+<div aria-hidden="true" class="icon">
+<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><path d="M5 7h14v10H8l-3 3V7z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+<h3>Reminders you send</h3>
+<p>A polite WhatsApp note is prepared. Nothing is sent until you tap Send.</p>
+</article>
+<article class="card">
+<div aria-hidden="true" class="icon">
+<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><path d="M7 4h10v16l-5-3-5 3V4z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+<h3>Receipts</h3>
+<p>After a payment is saved, a receipt is ready: what came in, and what is still pending.</p>
+</article>
+<article class="card">
+<div aria-hidden="true" class="icon">
+<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><path d="M5 19V9l7-5 7 5v10H5z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path><path d="M10 19v-6h4v6" stroke="currentColor" stroke-width="1.8"></path></svg>
+</div>
+<h3>This month's profit</h3>
+<p>Profit is interest actually received. A pending month is not counted as profit.</p>
+</article>
+<article class="card">
+<div aria-hidden="true" class="icon">
+<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><path d="M6 4h9l3 3v13H6V4z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path><path d="M9 12h6M9 16h4" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
+</div>
+<h3>Reports</h3>
+<p>Download a PDF or spreadsheet for a month, a year, or dates you choose.</p>
+</article>
+<article class="card">
+<div aria-hidden="true" class="icon">
+<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><path d="M12 4v10M8 10l4 4 4-4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path><path d="M5 18h14" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
+</div>
+<h3>Backup</h3>
+<p>Save a backup file, or keep a copy on your own Google Drive. The previous copy is kept too.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section alt" id="screens">
+<div class="wrap">
+<p class="eyebrow">Inside the app</p>
+<h2>The screens you will open every day</h2>
+<p class="lead">Home shows the month. Parties holds the people. Collections shows who still has to pay. Account keeps the backup and the PIN.</p>
+<div class="split">
+<div class="phone">
+<img alt="One loan, with pending interest and transactions" decoding="async" height="2280" loading="lazy" src="images/screens/en_7_loan.png" width="1080"/>
+</div>
+<div>
+<h3>One loan, written in full</h3>
+<p>Open a party and you see the principal still outstanding, the interest still pending, and each month that was not fully paid. Money received and money given are separate buttons, so a repayment is not mixed up with a fresh loan.</p>
+<p>Interest can be a percent each month, or a fixed rupee amount. The due day is the day you chose when the loan was written.</p>
+<p class="caption">Loan page, sample record.</p>
+</div>
+</div>
+<div class="split reverse">
+<div>
+<h3>Who is late, and who is due soon</h3>
+<p>Collections has two lists. Pending is interest whose date has passed. Upcoming is interest still due this month. From a row you can call, or open WhatsApp.</p>
+<p>On an upcoming payment, the chat button prepares a short, polite note with the amount and the date. You read it before it is sent.</p>
+</div>
+<div class="phone">
+<img alt="Collections list with one pending interest payment" decoding="async" height="2280" loading="lazy" src="images/screens/en_3_collections.png" width="1080"/>
+</div>
+</div>
+<div class="split">
+<div class="phone">
+<img alt="Reminder message ready to send on WhatsApp" decoding="async" height="2280" loading="lazy" src="images/screens/en_18_reminder.png" width="1080"/>
+</div>
+<div>
+<h3>A reminder you can check</h3>
+<p>The message names the person, the interest amount, how many days are left, and the due date. Hindi and English are both available. Nothing is sent until you tap Send.</p>
+<p>After you save a payment, a receipt is ready in the same way: what came in, and what is still pending on that loan.</p>
+</div>
+</div>
+<div class="split reverse">
+<div>
+<h3>Backup stays in your hands</h3>
+<p>Take a backup file and keep it off the phone. You can also connect your own Google Drive. The app saves the ledger there after a change, and keeps the previous copy as well.</p>
+<p>A PDF or spreadsheet report can be downloaded for a month, a year, or dates you choose. Past profit can be opened for last month, last year, or two years ago.</p>
+</div>
+<div class="phone">
+<img alt="Account screen with backup and report" decoding="async" height="2280" loading="lazy" src="images/screens/en_2_account.png" width="1080"/>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="gallery">
+<div class="wrap">
+<p class="eyebrow">More screens</p>
+<h2>Sample screens from the app</h2>
+<p class="lead">These pictures use sample names and amounts so the pages can be shown without anyone's real ledger. Slide sideways to see more.</p>
+<div class="gallery">
+<figure class="shot">
+<div class="phone"><img alt="PIN lock screen" decoding="async" height="2280" loading="lazy" src="images/screens/en_0_pin.png" width="1080"/></div>
+<figcaption class="shot-label">PIN lock</figcaption>
+</figure>
+<figure class="shot">
+<div class="phone"><img alt="Parties list" decoding="async" height="2280" loading="lazy" src="images/screens/en_4_parties.png" width="1080"/></div>
+<figcaption class="shot-label">Parties</figcaption>
+</figure>
+<figure class="shot">
+<div class="phone"><img alt="One party and their loans" decoding="async" height="2280" loading="lazy" src="images/screens/en_5_party.png" width="1080"/></div>
+<figcaption class="shot-label">One party</figcaption>
+</figure>
+<figure class="shot">
+<div class="phone"><img alt="Recording money received" decoding="async" height="2280" loading="lazy" src="images/screens/en_8_money_received.png" width="1080"/></div>
+<figcaption class="shot-label">Money received</figcaption>
+</figure>
+<figure class="shot">
+<div class="phone"><img alt="Upcoming interest this month" decoding="async" height="2280" loading="lazy" src="images/screens/en_17_upcoming.png" width="1080"/></div>
+<figcaption class="shot-label">Upcoming</figcaption>
+</figure>
+<figure class="shot">
+<div class="phone"><img alt="Report download screen" decoding="async" height="2280" loading="lazy" src="images/screens/en_9_report.png" width="1080"/></div>
+<figcaption class="shot-label">Report</figcaption>
+</figure>
+<figure class="shot">
+<div class="phone"><img alt="Past profit for a month" decoding="async" height="2280" loading="lazy" src="images/screens/en_10_profit_month.png" width="1080"/></div>
+<figcaption class="shot-label">Past profit</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section class="section alt" id="faq">
+<div class="wrap">
+<p class="eyebrow">Common questions</p>
+<h2>Before you keep the book on the phone</h2>
+<div class="faq">
+<details>
+<summary>Does Byaj Diary give loans or move money?</summary>
+<p>No. It is only a ledger. You already know the person. The app records what you write. It does not lend, collect, or transfer money.</p>
+</details>
+<details>
+<summary>Does the ledger need the internet?</summary>
+<p>The ledger works offline. The internet is needed only if you connect your own Google Drive for backup.</p>
+</details>
+<details>
+<summary>Where is my data stored?</summary>
+<p>On the phone. There is no Byaj Diary account and no Byaj Diary server. A backup file, a Drive copy, a report, or a WhatsApp message can leave the phone only when you choose that.</p>
+</details>
+<details>
+<summary>Can I open the same ledger on another phone?</summary>
+<p>Yes, if you restore from a backup file or from the Google Drive copy you connected. Without a backup, the record stays on the first phone.</p>
+</details>
+<details>
+<summary>What if I forget the PIN?</summary>
+<p>The PIN cannot be looked up. If fingerprint unlock is on, that can open the app. Otherwise the ledger can come back from a backup, and then a new PIN is made. Without a backup, the record on that phone cannot be opened.</p>
+</details>
+<details>
+<summary>Can I download the app from this page?</summary>
+<p>The Download button is on this page. It does not start a download yet, because the Google Play listing is not published. Until that listing is live, this website describes the app.</p>
+</details>
+</div>
+</div>
+</section>
+<article class="article" id="article">
+<div class="article-inner">
+<h2>A ledger for money you have already lent</h2>
+<p>Many people lend to someone they know: a relative, a neighbour, a person from the shop. The amount is written in a diary, or remembered. After a few months the diary has the loan, but not a clear answer to three questions. How much principal is still out? Did this month's interest come? What did last year actually bring in?</p>
+<p>Byaj Diary is built for that diary. It is not a bank, and it is not a place to find borrowers. You already know the person. The app only keeps the account straight.</p>
+<h3>How a loan is written</h3>
+<p>First add the party. Then open that party and add the loan: the amount, the date the money was given, and the interest. Interest is monthly. You can enter a rate, such as 2 percent a month, or a fixed amount, such as ₹2,000 a month. You also set the day of the month on which interest is due.</p>
+<p>If more money is given later, that is written as money given, and the principal goes up from that date. If part of the principal comes back, that is written as principal returned. Interest received is a separate entry, so profit is not mixed with the return of your own money.</p>
+<h3>What “pending” means</h3>
+<p>Each month has a due date. Until that date, the interest of the running month is shown as not due yet. On the due date it becomes pending if it has not been received. If ₹500 of a ₹2,000 month has come in, the loan page shows that ₹1,500 is still open for that month.</p>
+<p>When a payment covers more than one unpaid month, the oldest unpaid month is settled first. That is the same order a careful diary would use.</p>
+<h3>The morning interest is due</h3>
+<p>If you allow notifications, the phone can remind you at 9 in the morning on the due date. The notice names the party and the amount. The reminder can be turned off in Account.</p>
+<p>A WhatsApp note is different. The app prepares the words. You decide whether to send them. The note for an upcoming payment is polite, and it talks about interest, not about collecting the principal.</p>
+<h3>Where the record lives</h3>
+<p>The ledger is stored on the phone. There is no Byaj Diary account and no Byaj Diary server. The app needs the internet only when you connect Google Drive, and only for that backup.</p>
+<p>A PIN locks the app. If the PIN is forgotten, it cannot be looked up, because nobody else holds it. The ledger can come back from a backup file or from the Drive copy, and then a new PIN is made. Without a backup, a forgotten PIN means the record on that phone cannot be opened.</p>
+<p>Keep a backup outside the phone. A lost phone, or a phone that stops working, should not be the only copy of who owes what.</p>
+<h3>What this app will not do</h3>
+<p>It will not send money, collect money, or check a bank account. It will not decide whether a loan is allowed. It will not file a complaint or speak to the borrower unless you choose to send the message yourself. The figures are only as correct as the entries you write.</p>
+<p>The app is being prepared for Google Play. Until a store listing is published, the Download button on this page explains that status. It does not open a store link or a file.</p>
+</div>
+</article>
+<section class="download-band" id="download">
+<div class="wrap download-card">
+<p class="eyebrow">Android app</p>
+<h2>Download Byaj Diary</h2>
+<p>The app is being prepared for Google Play. The listing is not published yet, so this button does not download a file and does not open the store.</p>
+<a class="btn btn-brand" href="#download">Download</a>
+</div>
+</section>
+<section class="cta-band">
+<div class="wrap">
+<h2>Read the privacy note before the store listing</h2>
+<p>The ledger stays on the phone unless you save a backup, share a report, or send a message yourself.</p>
+<div class="hero-actions">
+<a class="btn btn-amber" href="#download">Download</a>
+<a class="btn btn-line btn-on-brand" href="privacy.html">Open Privacy</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<strong>Byaj Diary</strong>
+<p>A private ledger for money you lend. It does not give loans or move money.</p>
+</div>
+<div>
+<a href="./">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</div>
+<div>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+</div>
+</div>
+<p class="footer-copy">Screens on this website use sample records.</p>
+</div>
+</footer>
+<script defer src="js/site.js?v=seo1"></script>
 </body>
 </html>
