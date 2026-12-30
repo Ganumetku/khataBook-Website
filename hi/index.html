@@ -3,45 +3,70 @@
 <head>
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>ब्याज डायरी (Byaj Diary) — ब्याज और लोन हिसाब की निजी एंड्रॉइड ऐप</title>
-  <meta content="ब्याज डायरी अपना पैसा उधार देने वालों के लिए ऑफलाइन एंड्रॉइड हिसाब ऐप है। मूलधन, महीने का ब्याज, बाकी किस्त, बिल फोटो, व्हाट्सएप रसीद और बैकअप एक जगह रखें।" name="description"/>
+  <title>ब्याज डायरी (Byaj Diary) — ब्याज कैलकुलेटर और ऑफलाइन उधार खाता ऐप</title>
+  <meta content="मुफ्त ऑनलाइन ब्याज कैलकुलेटर से महीने का ब्याज निकालें और बिना इंटरनेट चलने वाले ब्याज डायरी ऐप से उधार, मूलधन, बाकी ब्याज और बैकअप का साफ हिसाब रखें।" name="description"/>
   <meta content="index, follow, max-image-preview:large" name="robots"/>
-  <meta content="#0B4F5C" name="theme-color"/>
+  <meta content="#086B65" name="theme-color"/>
   <link href="https://byajdiary.in/hi/" rel="canonical"/>
   <link href="https://byajdiary.in/" hreflang="en" rel="alternate"/>
   <link href="https://byajdiary.in/hi/" hreflang="hi" rel="alternate"/>
+  <link href="https://byajdiary.in/mr/" hreflang="mr" rel="alternate"/>
   <link href="https://byajdiary.in/" hreflang="x-default" rel="alternate"/>
   <meta content="website" property="og:type"/>
-  <meta content="ब्याज डायरी — Byaj Diary" property="og:site_name"/>
+  <meta content="Byaj Diary" property="og:site_name"/>
   <meta content="hi_IN" property="og:locale"/>
-  <meta content="en_IN" property="og:locale:alternate"/>
-  <meta content="ब्याज डायरी (Byaj Diary) — ब्याज और लोन हिसाब की निजी एंड्रॉइड ऐप" property="og:title"/>
-  <meta content="ब्याज डायरी अपना पैसा उधार देने वालों के लिए ऑफलाइन एंड्रॉइड हिसाब ऐप है। मूलधन, महीने का ब्याज, बाकी किस्त, बिल फोटो, व्हाट्सएप रसीद और बैकअप एक जगह रखें।" property="og:description"/>
+  <meta content="ब्याज डायरी (Byaj Diary) — ब्याज कैलकुलेटर और ऑफलाइन उधार खाता ऐप" property="og:title"/>
+  <meta content="मुफ्त ऑनलाइन ब्याज कैलकुलेटर से महीने का ब्याज निकालें और बिना इंटरनेट चलने वाले ब्याज डायरी ऐप से उधार, मूलधन, बाकी ब्याज और बैकअप का साफ हिसाब रखें।" property="og:description"/>
   <meta content="https://byajdiary.in/hi/" property="og:url"/>
   <meta content="https://byajdiary.in/images/og-cover.png" property="og:image"/>
   <meta content="1200" property="og:image:width"/>
   <meta content="630" property="og:image:height"/>
-  <meta content="ब्याज डायरी ऑफलाइन एंड्रॉइड लोन और महीने के ब्याज का हिसाब ऐप" property="og:image:alt"/>
+  <meta content="Byaj Diary offline Android loan ledger and interest calculator" property="og:image:alt"/>
   <meta content="summary_large_image" name="twitter:card"/>
-  <meta content="ब्याज डायरी (Byaj Diary) — ब्याज और लोन हिसाब की निजी एंड्रॉइड ऐप" name="twitter:title"/>
-  <meta content="ब्याज डायरी अपना पैसा उधार देने वालों के लिए ऑफलाइन एंड्रॉइड हिसाब ऐप है। मूलधन, महीने का ब्याज, बाकी किस्त, बिल फोटो, व्हाट्सएप रसीद और बैकअप एक जगह रखें।" name="twitter:description"/>
+  <meta content="ब्याज डायरी (Byaj Diary) — ब्याज कैलकुलेटर और ऑफलाइन उधार खाता ऐप" name="twitter:title"/>
+  <meta content="मुफ्त ऑनलाइन ब्याज कैलकुलेटर से महीने का ब्याज निकालें और बिना इंटरनेट चलने वाले ब्याज डायरी ऐप से उधार, मूलधन, बाकी ब्याज और बैकअप का साफ हिसाब रखें।" name="twitter:description"/>
   <meta content="https://byajdiary.in/images/og-cover.png" name="twitter:image"/>
   <link href="../images/logo.png" rel="icon"/>
   <link href="../images/logo.png" rel="apple-touch-icon"/>
-  <link href="../css/site.css?v=seo1" rel="stylesheet"/>
+  <link as="image" href="../images/screens/webp/hi_1_home.webp" rel="preload"/>
+  <link as="font" crossorigin="" href="../fonts/NotoSansDevanagari-Regular.ttf" rel="preload" type="font/ttf"/>
+  <style>@font-face{font-family:"Noto Sans Devanagari";src:url("../fonts/NotoSansDevanagari-Regular.ttf") format("truetype");font-weight:400;font-display:swap}@font-face{font-family:"Noto Sans Devanagari";src:url("../fonts/NotoSansDevanagari-Bold.ttf") format("truetype");font-weight:700;font-display:swap}:root{--brand:#086b65;--brand-deep:#054945;--brand-light:#0f8a82;--tint:#e2f2f0;--amber:#ffb92e;--paper:#f5f7fc;--cream:#fbf8f3;--ink:#232b3e;--muted:#525e6a;--line:#d6e2e0;--white:#fff;--shadow:0 18px 40px rgba(8,107,101,.1);--radius:18px}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font-family:Outfit,"Noto Sans Devanagari",sans-serif;font-size:17px;line-height:1.65}html[lang="hi"] body,html[lang="mr"] body{font-family:"Noto Sans Devanagari",Outfit,sans-serif;line-height:1.75}img{max-width:100%;height:auto;display:block}.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}.skip{position:absolute;left:12px;top:-48px}.site-header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.header-row{display:flex;align-items:center;gap:14px;min-height:74px}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:18px}.brand img{width:38px;height:38px;border-radius:10px}.nav{display:flex;gap:14px;margin-left:auto;align-items:center}.nav>a,.nav-drop-btn{color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap}.nav-group{position:relative}.nav-submenu{display:none}.lang-switch{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:var(--white);padding:2px;gap:2px}.lang-switch a{color:var(--ink);text-decoration:none;font-size:13px;padding:4px 9px;border-radius:999px}.lang-switch a[aria-current="true"]{background:var(--brand);color:var(--white)}.menu-btn{display:none;margin-left:auto;border:1px solid var(--line);background:var(--white);color:var(--brand);border-radius:999px;padding:6px 12px}.hero{background:radial-gradient(circle at 88% 12%,rgba(255,185,46,.18),transparent 28%),linear-gradient(180deg,#ebf5f4 0%,var(--paper) 100%);padding:52px 0 32px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:36px;align-items:center}.kicker{display:inline-flex;margin:0 0 14px;padding:6px 12px;border-radius:999px;background:var(--white);color:var(--brand);font-size:13px;font-weight:600}.hero h1{margin:0 0 12px;font-size:clamp(32px,4.1vw,50px);line-height:1.14;font-weight:600}.hero-tagline{margin:0 0 16px;font-size:18px;font-weight:600;color:var(--brand)}.hero p{margin:0 0 14px;max-width:39em;color:#36424d}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.hero-stage{position:relative;min-height:500px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.phones{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:14px;z-index:1}.phone{width:228px;padding:4px;border-radius:24px;background:#1c1f24}.phone img{border-radius:20px;width:100%}.phone.side{width:188px;margin-bottom:36px}.sample-chip{margin:14px 0 0;background:var(--white);color:var(--brand);border-radius:12px;padding:8px 12px;font-size:13px;font-weight:600}.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}.fact{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px 16px}.page-head{background:linear-gradient(180deg,#ebf5f4 0%,var(--white) 100%);border-bottom:1px solid var(--line);padding:36px 0 28px}.page-head h1{margin:0 0 12px;font-size:clamp(28px,3.4vw,38px);line-height:1.2;font-weight:600}.page-head p{margin:6px 0 0;color:var(--muted);max-width:46em}.crumbs{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;margin:0 0 12px;padding:0;list-style:none}.blog-tag{display:inline-block;padding:3px 9px;border-radius:999px;background:var(--tint);color:var(--brand);font-size:12px;font-weight:600}.article{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.article-inner{width:min(780px,calc(100% - 40px));margin:0 auto;padding:56px 0}.article h2{font-size:28px;margin:0 0 14px}.article h3{font-size:21px;margin:28px 0 8px}.article p,.article li{margin:0 0 12px}.article ul,.article ol{padding-left:1.25em}.article-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--muted);margin-top:10px}.legal{width:min(820px,calc(100% - 40px));margin:0 auto;padding:36px 0 64px}.formula-box{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:18px 0}.formula-box code{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;color:var(--brand-deep);background:var(--paper);padding:10px 12px;border-radius:8px;margin-top:8px;overflow-x:auto}.table-scroll{overflow-x:auto;margin-top:10px}.info-table{width:100%;border-collapse:collapse;font-size:14px}.info-table th,.info-table td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}.info-table th{color:var(--brand-deep);background:#f1f7f6;font-weight:600}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:12px 18px;border-radius:999px;border:1px solid transparent;font-weight:600;font-size:15px}.btn-brand{background:var(--brand);color:var(--white)}.btn-line{background:transparent;color:var(--brand);border-color:#a9cbc7}.btn-sm{padding:8px 14px;font-size:14px}.nav a.nav-download{padding:8px 14px;font-size:14px}@media(max-width:980px){.facts{grid-template-columns:1fr 1fr}}@media(max-width:860px){.hero{padding-top:34px}.hero-grid{grid-template-columns:1fr}.hero-stage{min-height:0;margin-top:12px}.phone.side{display:none}.menu-btn{display:inline-block}.nav{display:none}.facts{grid-template-columns:1fr}}.calc-shell{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow);margin-top:20px}.calc-modes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.calc-mode-btn{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}.calc-mode-btn.active{background:var(--brand);border-color:var(--brand);color:var(--white)}.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.calc-fields{display:grid;gap:14px}.calc-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.calc-fields label{display:grid;gap:6px;font-size:14px;font-weight:600}.calc-fields input,.calc-fields select{width:100%;padding:11px 13px;border:1px solid #c6d5d3;border-radius:12px;background:var(--white);color:var(--ink);font-size:16px;font-weight:500}.calc-hint{font-size:12px;font-weight:400;color:var(--muted)}.calc-presets,.calc-actions{display:flex;flex-wrap:wrap;gap:8px}.calc-preset{border:1px solid var(--line);background:var(--paper);color:var(--brand);border-radius:999px;padding:5px 11px;font-size:13px;font-weight:500}.calc-results{background:#f8fbfb;border:1px solid var(--line);border-radius:18px;padding:20px}.calc-kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}.calc-kpi{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px}.calc-kpi.highlight{background:var(--brand);border-color:var(--brand);color:var(--white)}.calc-kpi-label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}.calc-kpi.highlight .calc-kpi-label{color:#d5ecea}.calc-kpi-val{display:block;font-size:clamp(20px,2.2vw,25px);font-weight:600;line-height:1.2}.calc-bar-wrap{margin-top:16px}.calc-bar{height:12px;border-radius:999px;overflow:hidden;display:flex;background:var(--tint)}.calc-bar-p{background:var(--brand)}.calc-bar-i{background:var(--amber)}.calc-bar-legend{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:6px}.calc-note{font-size:13px;color:var(--muted);margin:12px 0 0}@media(max-width:980px){.calc-grid{grid-template-columns:1fr}}@media(max-width:860px){.calc-row,.calc-kpis{grid-template-columns:1fr}}</style>
+  <link href="../css/site.min.css?v=2" media="print" onload="this.media='all'" rel="stylesheet"/>
+  <noscript><link href="../css/site.min.css?v=2" rel="stylesheet"/></noscript>
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://byajdiary.in/#organization",
+      "name": "Byaj Diary",
+      "alternateName": [
+        "ब्याज डायरी",
+        "व्याज डायरी"
+      ],
+      "url": "https://byajdiary.in/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://byajdiary.in/images/logo.png",
+        "width": 192,
+        "height": 192
+      }
+    },
     {
       "@type": "WebSite",
       "@id": "https://byajdiary.in/#website",
       "url": "https://byajdiary.in/",
       "name": "Byaj Diary",
       "alternateName": "ब्याज डायरी",
+      "publisher": {
+        "@id": "https://byajdiary.in/#organization"
+      },
       "inLanguage": [
         "en",
-        "hi"
+        "hi",
+        "mr"
       ]
     },
     {
@@ -56,7 +81,7 @@
         "hi"
       ],
       "url": "https://byajdiary.in/hi/",
-      "description": "ब्याज डायरी अपना पैसा उधार देने वालों के लिए ऑफलाइन एंड्रॉइड हिसाब ऐप है। मूलधन, महीने का ब्याज, बाकी किस्त, बिल फोटो, व्हाट्सएप रसीद और बैकअप एक जगह रखें।",
+      "description": "ब्याज डायरी अपना पैसा उधार देने वालों के लिए ऑफलाइन एंड्रॉइड लोन और ब्याज हिसाब ऐप है। पार्टी, मूलधन, महीने का ब्याज, रसीद, PDF/CSV रिपोर्ट और Google Drive बैकअप एक जगह रखें।",
       "image": "https://byajdiary.in/images/og-cover.png",
       "screenshot": [
         "https://byajdiary.in/images/screens/hi_1_home.png",
@@ -68,6 +93,9 @@
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "INR"
+      },
+      "publisher": {
+        "@id": "https://byajdiary.in/#organization"
       }
     },
     {
@@ -80,47 +108,39 @@
           "name": "क्या ब्याज डायरी लोन देती है या पैसे भेजती है?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "नहीं। यह सिर्फ हिसाब है। व्यक्ति को आप पहले से जानते हैं। ऐप वही लिखता है जो आप दर्ज करते हैं। यह लोन नहीं देता, वसूली नहीं करता, और पैसे ट्रांसफर नहीं करता।"
+            "text": "नहीं। ब्याज डायरी केवल एक ऑफलाइन हिसाब और रिकॉर्ड रखने वाला ऐप है। यह लोन नहीं देती, उधार की मध्यस्थता नहीं करती और न ही किसी तरह का भुगतान प्रोसेस करती है।"
           }
         },
         {
           "@type": "Question",
-          "name": "क्या हिसाब के लिए इंटरनेट चाहिए?",
+          "name": "क्या हिसाब रखने के लिए इंटरनेट ज़रूरी है?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "हिसाब बिना इंटरनेट चलता है। इंटरनेट तभी चाहिए जब आप बैकअप के लिए अपना Google Drive जोड़ें।"
+            "text": "नहीं। पार्टी जोड़ना, लोन लिखना, ब्याज जोड़ना, भुगतान दर्ज करना और PDF/CSV रिपोर्ट बनाना बिना इंटरनेट काम करता है। इंटरनेट केवल Google Drive बैकअप के लिए चाहिए।"
           }
         },
         {
           "@type": "Question",
-          "name": "मेरा डेटा कहां रहता है?",
+          "name": "मेरा डेटा कहाँ सेव रहता है?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "फोन पर। ब्याज डायरी का कोई खाता नहीं है, और ब्याज डायरी का कोई सर्वर नहीं है। बैकअप फाइल, Drive कॉपी, रिपोर्ट, या WhatsApp संदेश तभी फोन से बाहर जाता है जब आप वह चुनें।"
+            "text": "पूरा डेटा आपके अपने फोन में रहता है। ब्याज डायरी का कोई सर्वर या खाता नहीं है। बैकअप फाइल, Drive कॉपी या WhatsApp संदेश तभी बाहर जाते हैं जब आप खुद भेजें।"
           }
         },
         {
           "@type": "Question",
-          "name": "क्या यही हिसाब दूसरे फोन पर खुल सकता है?",
+          "name": "ऐप में कौन सी भाषाएं उपलब्ध हैं?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "हां, अगर आप बैकअप फाइल से, या जोड़े गए Google Drive की कॉपी से रिस्टोर करें। बैकअप न हो तो रिकॉर्ड पहले फोन पर ही रहता है।"
+            "text": "एंड्रॉइड ऐप में हिंदी और अंग्रेजी दोनों भाषाओं का पूरा सपोर्ट है। आप अकाउंट सेटिंग से कभी भी भाषा बदल सकते हैं।"
           }
         },
         {
           "@type": "Question",
-          "name": "PIN भूल जाऊं तो?",
+          "name": "क्या ब्याज डायरी अभी Google Play पर डाउनलोड के लिए उपलब्ध है?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "PIN देखा नहीं जा सकता। फिंगरप्रिंट अनलॉक चालू हो तो उससे ऐप खुल सकता है। वरना हिसाब बैकअप से वापस आ सकता है, और फिर नया PIN बनता है। बैकअप न हो तो उस फोन का हिसाब नहीं खुलता।"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "क्या इस पेज से ऐप डाउनलोड हो सकता है?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "डाउनलोड बटन इस पेज पर है। यह अभी डाउनलोड शुरू नहीं करता, क्योंकि Google Play लिस्टिंग प्रकाशित नहीं हुई है। जब तक वह लिस्टिंग न आए, यह वेबसाइट ऐप का वर्णन करती है।"
+            "text": "ऐप (com.byaj.diary) अभी Google Play पर प्रकाशन के लिए तैयार हो रहा है (Coming Soon)। लिस्टिंग लाइव होने तक आप वेबसाइट पर मुफ्त ब्याज कैलकुलेटर इस्तेमाल कर सकते हैं।"
           }
         }
       ]
@@ -130,317 +150,306 @@
   </script>
 </head>
 <body>
-<a class="skip" href="#main">सीधे लेख पर जाएं</a>
+<a class="skip" href="#main">सीधे सामग्री पर जाएं</a>
 <header class="site-header">
-<div class="wrap header-row">
-<a class="brand" href="./">
-<img alt="" height="38" src="../images/logo.png" width="38"/>
-<span>ब्याज डायरी</span>
-</a>
-<button aria-expanded="false" class="menu-btn" data-menu="" type="button">मेनू</button>
-<nav class="nav">
-<a aria-current="page" href="./">होम</a>
-<a href="#features">सुविधाएं</a>
-<a href="#screens">स्क्रीन</a>
-<a href="#faq">सवाल</a>
-<a href="about.html">परिचय</a>
-<a href="privacy.html">गोपनीयता</a>
-<a href="contact.html">संपर्क</a>
-<a class="btn btn-brand nav-download" href="#download">डाउनलोड</a>
-<a class="lang" href="../" hreflang="en" lang="en">English</a>
-</nav>
-</div>
+  <div class="wrap header-row">
+    <a class="brand" href="../hi/">
+      <img alt="Byaj Diary Logo" height="38" src="../images/logo.png" width="38"/>
+      <span>ब्याज डायरी</span>
+    </a>
+    <button aria-expanded="false" class="menu-btn" data-menu="" type="button">मेनू</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../hi/" aria-current="page">होम</a>
+      <div class="nav-group">
+        <button aria-expanded="false" class="nav-drop-btn" data-dropdown-btn="" type="button">कैलकुलेटर</button>
+        <div class="nav-submenu">
+          <a href="../hi/byaj-calculator/">हिंदी ब्याज कैलकुलेटर</a>
+          <a href="../byaj-calculator/">ब्याज कैलकुलेटर (मुख्य)</a>
+          <a href="../monthly-interest-calculator/">महीने का ब्याज कैलकुलेटर</a>
+          <a href="../simple-interest-calculator/">साधारण ब्याज कैलकुलेटर</a>
+          <a href="../fixed-interest-calculator/">तय मासिक ब्याज कैलकुलेटर</a>
+          <a href="../interest-calculator-by-date/">तारीख से ब्याज कैलकुलेटर</a>
+        </div>
+      </div>
+      <a href="../hi/features/">सुविधाएं</a>
+      <a href="../blog/">ब्लॉग</a>
+      <a href="../hi/faq/">सवाल</a>
+      <a href="../hi/about/">परिचय</a>
+      <a class="btn btn-brand nav-download" href="../hi/download/">डाउनलोड</a>
+      <div class="lang-switch" aria-label="Language switcher">
+        <a href="../" hreflang="en" lang="en">EN</a>
+        <a href="../hi/" hreflang="hi" lang="hi" aria-current="true">हिंदी</a>
+        <a href="../mr/" hreflang="mr" lang="mr">मराठी</a>
+      </div>
+    </nav>
+  </div>
 </header>
 <main id="main">
 <section class="hero">
-<div class="wrap">
-<div class="hero-grid">
-<div>
-<p class="kicker">एंड्रॉइड हिसाब · बिना इंटरनेट</p>
-<h1>पैसा किसको दिया, और ब्याज आ रहा है या नहीं?</h1>
-<p>ब्याज डायरी उन लोगों की कॉपी है जो अपना पैसा उधार देते हैं। आप पार्टी, रकम, महीने का ब्याज और हर भुगतान लिखते हैं। चालू हिसाब फोन रखता है।</p>
-<p>यह लोन नहीं देती, और पैसे ट्रांसफर नहीं करती। हिसाब आपके फोन पर रहता है, जब तक आप खुद बैकअप न सेव करें।</p>
-<div class="hero-actions">
-<a class="btn btn-brand" href="#download">डाउनलोड</a>
-<a class="btn btn-line" href="#screens">स्क्रीन देखें</a>
-</div>
-</div>
-<div class="hero-stage">
-<div class="phones">
-<div class="phone side">
-<img alt="पार्टी सूची, नमूना नाम" decoding="async" height="2280" src="../images/screens/hi_4_parties.png" width="1080"/>
-</div>
-<div class="phone">
-<img alt="होम स्क्रीन, इस महीने का मुनाफा" fetchpriority="high" height="2280" src="../images/screens/hi_1_home.png" width="1080"/>
-</div>
-</div>
-<p class="sample-chip">नमूना हिसाब, असली उधार नहीं</p>
-</div>
-</div>
-<div class="facts">
-<div class="fact">
-<strong>बिना इंटरनेट</strong>
-<span>हिसाब के लिए नेटवर्क नहीं चाहिए।</span>
-</div>
-<div class="fact">
-<strong>हिंदी और अंग्रेजी</strong>
-<span>ऐप और यह साइट दोनों भाषा बदल सकते हैं।</span>
-</div>
-<div class="fact">
-<strong>PIN ताला</strong>
-<span>4 अंकों का PIN, और फोन में हो तो फिंगरप्रिंट।</span>
-</div>
-<div class="fact">
-<strong>ब्याज डायरी का सर्वर नहीं</strong>
-<span>हमारी तरफ कोई खाता नहीं बनाना है।</span>
-</div>
-</div>
-</div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="kicker">ऑफलाइन एंड्रॉइड हिसाब · जल्द आ रहा है</p>
+        <h1>ब्याज डायरी – उधार और ब्याज का डिजिटल हिसाब</h1>
+        <p class="hero-tagline">हर उधार, हर ब्याज, पूरा हिसाब। <span>· Every Loan. Every Interest. One Diary.</span></p>
+        <p>अपने दिए पैसे, पार्टी, मूलधन, प्रतिशत या तय महीने का ब्याज, बाकी किस्त और भुगतान का साफ हिसाब अपने फोन पर बिना इंटरनेट रखें।</p>
+        <p><strong>केवल रिकॉर्ड के लिए:</strong> ब्याज डायरी लोन नहीं देती, उधार नहीं दिलाती और पैसे ट्रांसफर या पेमेंट प्रोसेस नहीं करती।</p>
+        <div class="hero-actions">
+          <a class="btn btn-brand" href="#calculator">मुफ्त ब्याज कैलकुलेटर चलाएं</a>
+          <a class="btn btn-line" href="download/">ऐप की स्थिति (Coming Soon)</a>
+        </div>
+      </div>
+      <div class="hero-stage">
+        <div class="phones">
+          <div class="phone side"><picture>
+  <source srcset="../images/screens/webp/hi_4_parties.webp" type="image/webp"/>
+  <img alt="ब्याज डायरी पार्टी सूची स्क्रीन, नमूना नाम" decoding="async" loading="lazy" height="2280" src="../images/screens/hi_4_parties.png" width="1080"/>
+</picture></div>
+          <div class="phone"><picture>
+  <source srcset="../images/screens/webp/hi_1_home.webp" type="image/webp"/>
+  <img alt="ब्याज डायरी हिंदी होम स्क्रीन, इस महीने का मुनाफा और बाकी ब्याज" decoding="async" fetchpriority="high" height="2280" src="../images/screens/hi_1_home.png" width="1080"/>
+</picture></div>
+        </div>
+        <p class="sample-chip">असली ऐप स्क्रीन · केवल नमूना रिकॉर्ड</p>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><strong>बिना इंटरनेट</strong><span>ऑफलाइन हिसाब, कोई सर्वर या लॉगिन खाता नहीं।</span></div>
+      <div class="fact"><strong>हिंदी और अंग्रेजी</strong><span>ऐप के अंदर एक टैप में भाषा बदलें।</span></div>
+      <div class="fact"><strong>PIN और फिंगरप्रिंट</strong><span>4 अंकों का सुरक्षित ताला और बायोमेट्रिक अनलॉक।</span></div>
+      <div class="fact"><strong>PDF, CSV और Drive</strong><span>रिपोर्ट डाउनलोड करें और अपने Drive पर बैकअप रखें।</span></div>
+    </div>
+  </div>
 </section>
-<section class="section" id="features">
-<div class="wrap">
-<p class="eyebrow">क्या कर सकते हैं</p>
-<h2>हर लोन का साफ हिसाब</h2>
-<p class="lead">काम वही है जो सावधानी से लिखी डायरी करती है। जोड़, तारीखें, और बाकी महीने ऐप एक जगह रखता है।</p>
-<div class="cards">
-<article class="card">
-<div aria-hidden="true" class="icon">
-<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.8"></circle><path d="M4 18c.6-3 2.6-4.5 5-4.5S13.4 15 14 18" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path><circle cx="17" cy="9" r="2.2" stroke="currentColor" stroke-width="1.8"></circle><path d="M16.2 14.2c1.8.3 3.2 1.5 3.8 3.8" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
+
+<section class="section" id="calculator">
+  <div class="wrap">
+    <p class="eyebrow">मुफ्त ऑनलाइन टूल · कोई लॉगिन नहीं</p>
+    <h2>ऑनलाइन ब्याज कैलकुलेटर (महीने का और सालाना)</h2>
+    <p class="lead">₹100 पर महीने का सैकड़ा ब्याज, तय मासिक ब्याज या सालाना साधारण ब्याज तुरंत निकालें। आपकी कोई भी संख्या कहीं भेजी नहीं जाती।</p>
+    <div class="calc-shell" data-calc="byaj" data-mode-default="monthly" id="hi-home-byaj">
+  <div class="calc-modes" role="group" aria-label="Interest calculation mode">
+      <button type="button" class="calc-mode-btn active" data-calc-mode="monthly" aria-pressed="true">मासिक % (सैकड़ा)</button>
+      <button type="button" class="calc-mode-btn" data-calc-mode="fixed" aria-pressed="false">तय ₹ महीना</button>
+      <button type="button" class="calc-mode-btn" data-calc-mode="annual" aria-pressed="false">सालाना % (साधारण ब्याज)</button>
+    </div>
+  <div class="calc-grid">
+    <div class="calc-fields">
+      <label for="hi-home-byaj-p">मूलधन राशि (₹)
+        <input id="hi-home-byaj-p" name="principal" type="text" inputmode="decimal" value="1,00,000" autocomplete="off"/>
+      </label>
+
+      <div data-show-modes="monthly">
+        <label for="hi-home-byaj-r">महीने की ब्याज दर (%)
+          <input id="hi-home-byaj-r" name="rate" type="number" step="0.01" min="0.01" max="100" value="2"/>
+          <span class="calc-hint">उदाहरण: 2% का मतलब ₹100 पर ₹2 प्रति माह (24% सालाना)</span>
+        </label>
+      </div>
+
+      <div data-show-modes="fixed" hidden="">
+        <label for="hi-home-byaj-f">तय मासिक ब्याज (₹)
+          <input id="hi-home-byaj-f" name="fixedAmount" type="text" inputmode="decimal" value="2,000" autocomplete="off"/>
+        </label>
+      </div>
+      <div data-show-modes="annual" hidden="">
+        <label for="hi-home-byaj-ar">सालाना ब्याज दर (% वार्षिक)
+          <input id="hi-home-byaj-ar" name="annualRate" type="number" step="0.01" min="0.01" max="500" value="12"/>
+          <span class="calc-hint">सालाना दर, जैसे 12% p.a. (= 1% प्रति माह)</span>
+        </label>
+      </div>
+
+      <div class="calc-row">
+        <label for="hi-home-byaj-y">साल (वैकल्पिक)
+          <input id="hi-home-byaj-y" name="years" type="number" step="1" min="0" max="50" value="0"/>
+        </label>
+        <label for="hi-home-byaj-m">महीने
+          <input id="hi-home-byaj-m" name="months" type="number" step="1" min="0" max="600" value="12"/>
+        </label>
+      </div>
+
+      <div class="calc-presets" aria-label="Quick examples">
+        <button type="button" class="calc-preset" data-p="1,00,000" data-r="2" data-m="12">₹1 Lakh @ 2% (12 mo)</button>
+        <button type="button" class="calc-preset" data-p="50,000" data-r="3" data-m="6">₹50,000 @ 3% (6 mo)</button>
+        <button type="button" class="calc-preset" data-p="2,00,000" data-r="1.5" data-m="10">₹2 Lakh @ 1.5% (10 mo)</button>
+      </div>
+
+      <div class="calc-error" data-calc-error="" role="alert" aria-live="polite" hidden=""></div>
+
+      <div class="calc-actions">
+        <button type="button" class="btn btn-line btn-sm" data-calc-reset="">रीसेट करें</button>
+        <button type="button" class="btn btn-line btn-sm" data-calc-copy="">परिणाम कॉपी करें</button>
+        <button type="button" class="btn btn-line btn-sm" data-calc-share="">शेयर करें</button>
+      </div>
+    </div>
+
+    <div class="calc-results" aria-live="polite">
+      <div class="calc-kpis">
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">एक महीने का ब्याज</span>
+          <strong class="calc-kpi-val" data-out="monthly">₹2,000</strong>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">कुल ब्याज</span>
+          <strong class="calc-kpi-val" data-out="interest">₹24,000</strong>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">मूलधन</span>
+          <strong class="calc-kpi-val" data-out="principal">₹1,00,000</strong>
+        </div>
+        <div class="calc-kpi highlight">
+          <span class="calc-kpi-label">कुल देय राशि</span>
+          <strong class="calc-kpi-val" data-out="total">₹1,24,000</strong>
+        </div>
+      </div>
+      <div class="calc-bar-wrap">
+        <div class="calc-bar" aria-hidden="true">
+          <div class="calc-bar-p" data-bar="principal" style="width: 80.6%"></div>
+          <div class="calc-bar-i" data-bar="interest" style="width: 19.4%"></div>
+        </div>
+        <div class="calc-bar-legend">
+          <span><i class="calc-legend-dot" style="background: var(--brand)"></i>मूलधन</span>
+          <span><i class="calc-legend-dot" style="background: var(--amber)"></i>कुल ब्याज</span>
+        </div>
+      </div>
+      <p class="calc-note">समतुल्य दर: <strong data-out="extra1">24% p.a.</strong> · कुल अवधि: <strong data-out="extra2">12 mo</strong></p>
+      <p class="calc-note">यह गणना पूरी तरह आपके ब्राउज़र में होती है; कोई आंकड़ा बाहर नहीं भेजा जाता।</p>
+    </div>
+  </div>
 </div>
-<h3>पार्टी</h3>
-<p>जिनको पैसा दिया है, उन्हें जोड़ें। नाम या मोबाइल से खोजें। एक ही मोबाइल दो बार सेव नहीं होता।</p>
-</article>
-<article class="card">
-<div aria-hidden="true" class="icon">
-<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><rect height="14" rx="2" stroke="currentColor" stroke-width="1.8" width="16" x="4" y="5"></rect><path d="M8 9h8M8 13h5" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
-</div>
-<h3>लोन</h3>
-<p>रकम, तारीख, और महीने का ब्याज लिखें — प्रतिशत या तय रुपये।</p>
-</article>
-<article class="card">
-<div aria-hidden="true" class="icon">
-<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"></circle><path d="M12 8v5l3 2" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
-</div>
-<h3>देय और बाकी</h3>
-<p>वसूली दिखाती है कौन लेट है, और इस महीने किसका ब्याज अभी आना है।</p>
-</article>
-<article class="card">
-<div aria-hidden="true" class="icon">
-<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><path d="M5 7h14v10H8l-3 3V7z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path></svg>
-</div>
-<h3>याद, जिसे आप भेजें</h3>
-<p>विनम्र WhatsApp संदेश तैयार होता है। Send दबाने से पहले कुछ नहीं जाता।</p>
-</article>
-<article class="card">
-<div aria-hidden="true" class="icon">
-<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><path d="M7 4h10v16l-5-3-5 3V4z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path></svg>
-</div>
-<h3>रसीद</h3>
-<p>भुगतान सेव होने के बाद रसीद तैयार होती है: क्या मिला, और क्या बाकी है।</p>
-</article>
-<article class="card">
-<div aria-hidden="true" class="icon">
-<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><path d="M5 19V9l7-5 7 5v10H5z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path><path d="M10 19v-6h4v6" stroke="currentColor" stroke-width="1.8"></path></svg>
-</div>
-<h3>इस महीने का मुनाफा</h3>
-<p>मुनाफा असल में मिला ब्याज है। बाकी महीना मुनाफे में नहीं गिना जाता।</p>
-</article>
-<article class="card">
-<div aria-hidden="true" class="icon">
-<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><path d="M6 4h9l3 3v13H6V4z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path><path d="M9 12h6M9 16h4" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
-</div>
-<h3>रिपोर्ट</h3>
-<p>महीने, साल, या चुनी तारीखों की PDF या स्प्रेडशीट डाउनलोड करें।</p>
-</article>
-<article class="card">
-<div aria-hidden="true" class="icon">
-<svg fill="none" height="22" viewbox="0 0 24 24" width="22"><path d="M12 4v10M8 10l4 4 4-4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path><path d="M5 18h14" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
-</div>
-<h3>बैकअप</h3>
-<p>बैकअप फाइल सेव करें, या अपने Google Drive पर कॉपी रखें। पिछली कॉपी भी रहती है।</p>
-</article>
-</div>
-</div>
+    <p class="calc-note">पूरे विवरण और दो तारीखों के बीच का ब्याज निकालने के लिए <a href="byaj-calculator/">विस्तृत हिंदी ब्याज कैलकुलेटर</a> या <a href="../interest-calculator-by-date/">तारीख से ब्याज कैलकुलेटर</a> खोलें।</p>
+    <aside class="disclaimer-box" role="note"><strong>अस्वीकरण (Disclaimer):</strong> ब्याज डायरी एक वित्तीय रिकॉर्ड रखने और ब्याज गणना का टूल है। यह लोन नहीं देती, उधार देने की मध्यस्थता नहीं करती, लोन की किस्तें प्रोसेस नहीं करती, और वित्तीय सलाह नहीं देती। कैलकुलेटर के परिणाम आपके द्वारा दर्ज की गई जानकारी और बताई गई गणना मान्यताओं पर आधारित हैं।</aside>
+  </div>
 </section>
-<section class="section alt" id="screens">
-<div class="wrap">
-<p class="eyebrow">ऐप के अंदर</p>
-<h2>रोज खुलने वाली स्क्रीन</h2>
-<p class="lead">होम पर महीना दिखता है। पार्टी में लोग रहते हैं। वसूली में दिखता है किसे अभी देना है। अकाउंट में बैकअप और PIN रहता है।</p>
-<div class="split">
-<div class="phone">
-<img alt="एक लोन, बाकी ब्याज और लेन-देन" decoding="async" height="2280" loading="lazy" src="../images/screens/hi_7_loan.png" width="1080"/>
-</div>
-<div>
-<h3>एक लोन, पूरा लिखा हुआ</h3>
-<p>पार्टी खोलें तो बाकी मूलधन, बाकी ब्याज, और अधूरा महीना दिखता है। पैसे मिले और पैसे दिए अलग बटन हैं, ताकि वापसी और नया लोन आपस में न मिलें।</p>
-<p>ब्याज हर महीने प्रतिशत हो सकता है, या तय रुपये। ब्याज की तारीख वही रहती है जो लोन लिखते समय चुनी थी।</p>
-<p class="caption">लोन पेज, नमूना हिसाब।</p>
-</div>
-</div>
-<div class="split reverse">
-<div>
-<h3>कौन लेट है, और किसकी तारीख पास है</h3>
-<p>वसूली में दो सूचियां हैं। बाकी वह ब्याज है जिसकी तारीख निकल चुकी है। आने वाला इस महीने का बाकी ब्याज है। पंक्ति से कॉल कर सकते हैं, या WhatsApp खोल सकते हैं।</p>
-<p>आने वाले भुगतान पर चैट बटन रकम और तारीख वाला छोटा, विनम्र संदेश बनाता है। भेजने से पहले आप उसे पढ़ लेते हैं।</p>
-</div>
-<div class="phone">
-<img alt="वसूली सूची, एक बाकी ब्याज" decoding="async" height="2280" loading="lazy" src="../images/screens/hi_3_collections.png" width="1080"/>
-</div>
-</div>
-<div class="split">
-<div class="phone">
-<img alt="WhatsApp पर भेजने के लिए तैयार याद" decoding="async" height="2280" loading="lazy" src="../images/screens/hi_18_reminder.png" width="1080"/>
-</div>
-<div>
-<h3>याद दिलाने का संदेश, जिसे आप देख सकते हैं</h3>
-<p>संदेश में व्यक्ति का नाम, ब्याज की रकम, कितने दिन बाकी हैं, और तारीख होती है। हिंदी और अंग्रेजी दोनों हैं। Send दबाने से पहले कुछ नहीं जाता।</p>
-<p>भुगतान सेव करने के बाद उसी तरह रसीद तैयार होती है: क्या मिला, और उस लोन पर अब क्या बाकी है।</p>
-</div>
-</div>
-<div class="split reverse">
-<div>
-<h3>बैकअप आपके हाथ में रहता है</h3>
-<p>बैकअप फाइल लें और उसे फोन से बाहर रखें। अपना Google Drive भी जोड़ सकते हैं। बदलाव के बाद ऐप हिसाब वहां सेव करता है, और पिछली कॉपी भी रखता है।</p>
-<p>PDF या Excel वाली रिपोर्ट महीने, साल, या चुनी तारीखों की डाउनलोड हो सकती है। पिछला मुनाफा पिछले महीने, पिछले साल, या दो साल पहले का खुल सकता है।</p>
-</div>
-<div class="phone">
-<img alt="अकाउंट स्क्रीन, बैकअप और रिपोर्ट" decoding="async" height="2280" loading="lazy" src="../images/screens/hi_2_account.png" width="1080"/>
-</div>
-</div>
-</div>
+
+<section class="section alt" id="features">
+  <div class="wrap">
+    <p class="eyebrow">ऐप की मुख्य सुविधाएं</p>
+    <h2>साफ डायरी जैसा सरल और सटीक हिसाब</h2>
+    <div class="cards">
+      <article class="card"><h3>पार्टी प्रबंधन</h3><p>नाम, मोबाइल और पते के साथ पार्टी जोड़ें। एक ही मोबाइल नंबर दोबारा सेव नहीं होता।</p></article>
+      <article class="card"><h3>मासिक % या तय ब्याज</h3><p>2% महीना जैसा प्रतिशत या ₹1,500 महीना जैसी तय रकम लिखें।</p></article>
+      <article class="card"><h3>बाकी मूलधन और ब्याज</h3><p>ब्याज और मूलधन की वापसी अलग दिखती है; सबसे पुराना बाकी महीना पहले चुकता होता है।</p></article>
+      <article class="card"><h3>याद और WhatsApp रसीद</h3><p>तारीख की सुबह याद दिलाने की सुविधा और WhatsApp पर विनम्र संदेश तैयार।</p></article>
+    </div>
+    <div class="hero-actions"><a class="btn btn-line" href="features/">सभी सुविधाएं देखें</a></div>
+  </div>
 </section>
-<section class="section" id="gallery">
-<div class="wrap">
-<p class="eyebrow">और स्क्रीन</p>
-<h2>ऐप की नमूना स्क्रीन</h2>
-<p class="lead">इन तस्वीरों पर नमूना नाम और रकम हैं, ताकि किसी का असली हिसाब दिखाए बिना पेज दिखाए जा सकें। और देखने के लिए बगल में सरकाएं।</p>
-<div class="gallery">
-<figure class="shot">
-<div class="phone"><img alt="PIN ताला स्क्रीन" decoding="async" height="2280" loading="lazy" src="../images/screens/hi_0_pin.png" width="1080"/></div>
-<figcaption class="shot-label">PIN ताला</figcaption>
-</figure>
-<figure class="shot">
-<div class="phone"><img alt="पार्टी सूची" decoding="async" height="2280" loading="lazy" src="../images/screens/hi_4_parties.png" width="1080"/></div>
-<figcaption class="shot-label">पार्टी</figcaption>
-</figure>
-<figure class="shot">
-<div class="phone"><img alt="एक पार्टी और उसके लोन" decoding="async" height="2280" loading="lazy" src="../images/screens/hi_5_party.png" width="1080"/></div>
-<figcaption class="shot-label">एक पार्टी</figcaption>
-</figure>
-<figure class="shot">
-<div class="phone"><img alt="पैसे मिले, दर्ज करना" decoding="async" height="2280" loading="lazy" src="../images/screens/hi_8_money_received.png" width="1080"/></div>
-<figcaption class="shot-label">पैसे मिले</figcaption>
-</figure>
-<figure class="shot">
-<div class="phone"><img alt="इस महीने आने वाला ब्याज" decoding="async" height="2280" loading="lazy" src="../images/screens/hi_17_upcoming.png" width="1080"/></div>
-<figcaption class="shot-label">आने वाला</figcaption>
-</figure>
-<figure class="shot">
-<div class="phone"><img alt="रिपोर्ट डाउनलोड स्क्रीन" decoding="async" height="2280" loading="lazy" src="../images/screens/hi_9_report.png" width="1080"/></div>
-<figcaption class="shot-label">रिपोर्ट</figcaption>
-</figure>
-<figure class="shot">
-<div class="phone"><img alt="एक महीने का पिछला मुनाफा" decoding="async" height="2280" loading="lazy" src="../images/screens/hi_10_profit_month.png" width="1080"/></div>
-<figcaption class="shot-label">पिछला मुनाफा</figcaption>
-</figure>
-</div>
-</div>
+
+<section class="section" id="screens">
+  <div class="wrap">
+    <p class="eyebrow">ऐप के अंदर</p>
+    <h2>ब्याज डायरी की हिंदी स्क्रीन</h2>
+    <div class="gallery">
+      <figure class="shot"><div class="phone"><picture>
+  <source srcset="../images/screens/webp/hi_7_loan.webp" type="image/webp"/>
+  <img alt="लोन पेज, मूलधन और बाकी ब्याज" decoding="async" loading="lazy" height="2280" src="../images/screens/hi_7_loan.png" width="1080"/>
+</picture></div><figcaption class="shot-label">लोन का पूरा हिसाब</figcaption></figure>
+      <figure class="shot"><div class="phone"><picture>
+  <source srcset="../images/screens/webp/hi_3_collections.webp" type="image/webp"/>
+  <img alt="वसूली सूची, बाकी और आने वाला ब्याज" decoding="async" loading="lazy" height="2280" src="../images/screens/hi_3_collections.png" width="1080"/>
+</picture></div><figcaption class="shot-label">वसूली सूची</figcaption></figure>
+      <figure class="shot"><div class="phone"><picture>
+  <source srcset="../images/screens/webp/hi_8_money_received.webp" type="image/webp"/>
+  <img alt="पैसे मिले दर्ज करने की स्क्रीन" decoding="async" loading="lazy" height="2280" src="../images/screens/hi_8_money_received.png" width="1080"/>
+</picture></div><figcaption class="shot-label">भुगतान एंट्री</figcaption></figure>
+      <figure class="shot"><div class="phone"><picture>
+  <source srcset="../images/screens/webp/hi_18_reminder.webp" type="image/webp"/>
+  <img alt="WhatsApp पर भेजने योग्य याद संदेश" decoding="async" loading="lazy" height="2280" src="../images/screens/hi_18_reminder.png" width="1080"/>
+</picture></div><figcaption class="shot-label">WhatsApp याद</figcaption></figure>
+      <figure class="shot"><div class="phone"><picture>
+  <source srcset="../images/screens/webp/hi_9_report.webp" type="image/webp"/>
+  <img alt="PDF और स्प्रेडशीट रिपोर्ट डाउनलोड" decoding="async" loading="lazy" height="2280" src="../images/screens/hi_9_report.png" width="1080"/>
+</picture></div><figcaption class="shot-label">PDF / CSV रिपोर्ट</figcaption></figure>
+      <figure class="shot"><div class="phone"><picture>
+  <source srcset="../images/screens/webp/hi_2_account.webp" type="image/webp"/>
+  <img alt="अकाउंट, Google Drive बैकअप और PIN" decoding="async" loading="lazy" height="2280" src="../images/screens/hi_2_account.png" width="1080"/>
+</picture></div><figcaption class="shot-label">Drive बैकअप</figcaption></figure>
+    </div>
+  </div>
 </section>
+
 <section class="section alt" id="faq">
-<div class="wrap">
-<p class="eyebrow">आम सवाल</p>
-<h2>फोन पर हिसाब रखने से पहले</h2>
-<div class="faq">
-<details>
-<summary>क्या ब्याज डायरी लोन देती है या पैसे भेजती है?</summary>
-<p>नहीं। यह सिर्फ हिसाब है। व्यक्ति को आप पहले से जानते हैं। ऐप वही लिखता है जो आप दर्ज करते हैं। यह लोन नहीं देता, वसूली नहीं करता, और पैसे ट्रांसफर नहीं करता।</p>
-</details>
-<details>
-<summary>क्या हिसाब के लिए इंटरनेट चाहिए?</summary>
-<p>हिसाब बिना इंटरनेट चलता है। इंटरनेट तभी चाहिए जब आप बैकअप के लिए अपना Google Drive जोड़ें।</p>
-</details>
-<details>
-<summary>मेरा डेटा कहां रहता है?</summary>
-<p>फोन पर। ब्याज डायरी का कोई खाता नहीं है, और ब्याज डायरी का कोई सर्वर नहीं है। बैकअप फाइल, Drive कॉपी, रिपोर्ट, या WhatsApp संदेश तभी फोन से बाहर जाता है जब आप वह चुनें।</p>
-</details>
-<details>
-<summary>क्या यही हिसाब दूसरे फोन पर खुल सकता है?</summary>
-<p>हां, अगर आप बैकअप फाइल से, या जोड़े गए Google Drive की कॉपी से रिस्टोर करें। बैकअप न हो तो रिकॉर्ड पहले फोन पर ही रहता है।</p>
-</details>
-<details>
-<summary>PIN भूल जाऊं तो?</summary>
-<p>PIN देखा नहीं जा सकता। फिंगरप्रिंट अनलॉक चालू हो तो उससे ऐप खुल सकता है। वरना हिसाब बैकअप से वापस आ सकता है, और फिर नया PIN बनता है। बैकअप न हो तो उस फोन का हिसाब नहीं खुलता।</p>
-</details>
-<details>
-<summary>क्या इस पेज से ऐप डाउनलोड हो सकता है?</summary>
-<p>डाउनलोड बटन इस पेज पर है। यह अभी डाउनलोड शुरू नहीं करता, क्योंकि Google Play लिस्टिंग प्रकाशित नहीं हुई है। जब तक वह लिस्टिंग न आए, यह वेबसाइट ऐप का वर्णन करती है।</p>
-</details>
-</div>
-</div>
+  <div class="wrap">
+    <p class="eyebrow">आम सवाल</p>
+    <h2>अक्सर पूछे जाने वाले सवाल</h2>
+    <div class="faq">
+      <details><summary>क्या ब्याज डायरी लोन देती है या पैसे भेजती है?</summary><p>नहीं। ब्याज डायरी केवल एक ऑफलाइन हिसाब और रिकॉर्ड रखने वाला ऐप है। यह लोन नहीं देती, उधार की मध्यस्थता नहीं करती और न ही किसी तरह का भुगतान प्रोसेस करती है।</p></details>
+      <details><summary>क्या हिसाब रखने के लिए इंटरनेट ज़रूरी है?</summary><p>नहीं। पार्टी जोड़ना, लोन लिखना, ब्याज जोड़ना, भुगतान दर्ज करना और PDF/CSV रिपोर्ट बनाना बिना इंटरनेट काम करता है। इंटरनेट केवल Google Drive बैकअप के लिए चाहिए।</p></details>
+      <details><summary>मेरा डेटा कहाँ सेव रहता है?</summary><p>पूरा डेटा आपके अपने फोन में रहता है। ब्याज डायरी का कोई सर्वर या खाता नहीं है। बैकअप फाइल, Drive कॉपी या WhatsApp संदेश तभी बाहर जाते हैं जब आप खुद भेजें।</p></details>
+      <details><summary>ऐप में कौन सी भाषाएं उपलब्ध हैं?</summary><p>एंड्रॉइड ऐप में हिंदी और अंग्रेजी दोनों भाषाओं का पूरा सपोर्ट है। आप अकाउंट सेटिंग से कभी भी भाषा बदल सकते हैं।</p></details>
+      <details><summary>क्या ब्याज डायरी अभी Google Play पर डाउनलोड के लिए उपलब्ध है?</summary><p>ऐप (com.byaj.diary) अभी Google Play पर प्रकाशन के लिए तैयार हो रहा है (Coming Soon)। लिस्टिंग लाइव होने तक आप वेबसाइट पर मुफ्त ब्याज कैलकुलेटर इस्तेमाल कर सकते हैं।</p></details>
+    </div>
+  </div>
 </section>
-<article class="article" id="article">
-<div class="article-inner">
-<h2>जो पैसा आप दे चुके हैं, उसका हिसाब</h2>
-<p>बहुत लोग जान-पहचान वाले को पैसा देते हैं: रिश्तेदार, पड़ोसी, दुकान वाला। रकम डायरी में लिखी जाती है, या याद रखी जाती है। कुछ महीनों बाद डायरी में लोन तो होता है, पर तीन सवाल साफ नहीं होते। कितना मूलधन अभी बाहर है? इस महीने का ब्याज आया या नहीं? पिछले साल असल में कितना आया?</p>
-<p>ब्याज डायरी उसी हिसाब के लिए बनी है। यह बैंक नहीं है, और उधार लेने वाले ढूंढने की जगह नहीं है। व्यक्ति को आप पहले से जानते हैं। ऐप सिर्फ हिसाब सीधा रखता है।</p>
-<h3>लोन कैसे लिखा जाता है</h3>
-<p>पहले पार्टी जोड़ें। फिर उस पार्टी को खोलकर लोन जोड़ें: रकम, पैसा देने की तारीख, और ब्याज। ब्याज महीने का होता है। दर डाल सकते हैं, जैसे 2 प्रतिशत महीना, या तय रकम, जैसे ₹2,000 महीना। महीने का वह दिन भी चुनते हैं जिस दिन ब्याज देना है।</p>
-<p>बाद में और पैसा दिया जाए तो वह 'पैसे दिए' में लिखा जाता है, और उस तारीख से मूलधन बढ़ता है। मूलधन का हिस्सा वापस आए तो वह 'मूलधन वापस' में लिखा जाता है। मिला ब्याज अलग लिखा जाता है, ताकि मुनाफा अपने पैसे की वापसी से न मिले।</p>
-<h3>“बाकी” का मतलब</h3>
-<p>हर महीने की एक तारीख होती है। उस तारीख तक चालू महीने का ब्याज 'अभी देय नहीं' दिखता है। तारीख पर, अगर मिला नहीं, तो वह बाकी हो जाता है। ₹2,000 के महीने में ₹500 आ गए हों, तो लोन पेज दिखाता है कि उस महीने के ₹1,500 अभी बाकी हैं।</p>
-<p>जब एक भुगतान एक से ज्यादा बाकी महीनों को ढकता है, तो सबसे पुराना बाकी महीना पहले चुकता होता है। सावधानी से लिखी डायरी भी यही क्रम रखती है।</p>
-<h3>जिस सुबह ब्याज देना हो</h3>
-<p>अगर आप सूचना की अनुमति दें, तो ब्याज की तारीख की सुबह 9 बजे फोन याद दिला सकता है। सूचना में पार्टी और रकम होती है। याद दिलाना अकाउंट से बंद किया जा सकता है।</p>
-<p>WhatsApp का संदेश अलग है। ऐप शब्द तैयार करता है। भेजना है या नहीं, यह आप तय करते हैं। आने वाले भुगतान का संदेश विनम्र होता है, और उसमें ब्याज की बात होती है, मूलधन वसूलने की नहीं।</p>
-<h3>हिसाब कहां रहता है</h3>
-<p>हिसाब फोन पर रहता है। ब्याज डायरी का कोई खाता नहीं है, और ब्याज डायरी का कोई सर्वर नहीं है। इंटरनेट तभी चाहिए जब आप Google Drive जोड़ें, और वह भी सिर्फ उस बैकअप के लिए।</p>
-<p>PIN ऐप बंद रखता है। PIN भूल जाएं तो उसे देखा नहीं जा सकता, क्योंकि वह किसी और के पास नहीं है। हिसाब बैकअप फाइल या Drive की कॉपी से वापस आ सकता है, और फिर नया PIN बनता है। बैकअप न हो, तो PIN भूलने पर उस फोन का हिसाब नहीं खुलता।</p>
-<p>बैकअप फोन के बाहर रखें। फोन खो जाए, या फोन बंद हो जाए, तो किसका कितना बाकी है इसकी इकलौती कॉपी नहीं रहनी चाहिए।</p>
-<h3>यह ऐप क्या नहीं करेगा</h3>
-<p>यह पैसे नहीं भेजेगा, पैसे नहीं वसूलेगा, और बैंक खाता नहीं देखेगा। यह तय नहीं करेगा कि कोई लोन सही है या नहीं। यह शिकायत नहीं करेगा, और उधार लेने वाले से बात नहीं करेगा, जब तक आप खुद संदेश न भेजें। आंकड़े उतने ही सही हैं जितनी एंट्री आप लिखते हैं।</p>
-<p>ऐप Google Play के लिए तैयार किया जा रहा है। जब तक स्टोर लिस्टिंग न आए, इस पेज का डाउनलोड बटन यही बताता है। वह स्टोर लिंक या फाइल नहीं खोलता।</p>
-</div>
-</article>
+
 <section class="download-band" id="download">
-<div class="wrap download-card">
-<p class="eyebrow">एंड्रॉइड ऐप</p>
-<h2>ब्याज डायरी डाउनलोड करें</h2>
-<p>ऐप Google Play के लिए तैयार किया जा रहा है। लिस्टिंग अभी प्रकाशित नहीं हुई है, इसलिए यह बटन फाइल डाउनलोड नहीं करता और स्टोर नहीं खोलता।</p>
-<a class="btn btn-brand" href="#download">डाउनलोड</a>
-</div>
+  <div class="wrap download-card">
+    <span class="status-pill">जल्द आ रहा है · Android</span>
+    <h2>ब्याज डायरी डाउनलोड करें (जल्द आ रहा है)</h2>
+    <p>ऊपर ब्याज की गणना मुफ्त करें। सभी पार्टियों, उधार, महीने के ब्याज और भुगतान का पूरा हिसाब फोन पर बिना इंटरनेट रखने के लिए ब्याज डायरी तैयार की जा रही है। Google Play लिस्टिंग (<code>com.byaj.diary</code>) अभी प्रकाशित नहीं हुई है।</p>
+    <div class="hero-actions">
+      <a class="btn btn-brand" data-download-btn="" href="#download">Play Store पर जल्द आ रहा है</a>
+      <a class="btn btn-line" href="../hi/byaj-calculator/">ब्याज कैलकुलेटर खोलें</a>
+    </div>
+    <p class="download-feedback" data-download-feedback="" hidden=""></p>
+    <p class="store-meta">पैकेज ID: <code>com.byaj.diary</code> · भाषा: हिंदी और अंग्रेजी · प्रारंभिक रिलीज़: निःशुल्क</p>
+  </div>
 </section>
-<section class="cta-band">
-<div class="wrap">
-<h2>स्टोर लिस्टिंग से पहले गोपनीयता पढ़ें</h2>
-<p>हिसाब फोन पर रहता है, जब तक आप खुद बैकअप न सेव करें, रिपोर्ट न शेयर करें, या संदेश न भेजें।</p>
-<div class="hero-actions">
-<a class="btn btn-amber" href="#download">डाउनलोड</a>
-<a class="btn btn-line btn-on-brand" href="privacy.html">गोपनीयता खोलें</a>
-</div>
-</div>
+
+<section class="section alt">
+  <div class="wrap">
+    <p class="eyebrow">हिंदी में पढ़ें</p>
+    <h2>ब्याज और उधार हिसाब की उपयोगी गाइड</h2>
+    <div class="cards-3">
+      <article class="card"><h3><a href="../blog/1-lakh-ka-2-percent-mahine-ka-byaj/" style="text-decoration:none;color:inherit">1 लाख का 2 प्रतिशत महीने का ब्याज कितना होगा?</a></h3><p>सूत्र, तालिका और वास्तविक उदाहरणों के साथ पूरी गणना।</p></article>
+      <article class="card"><h3><a href="../blog/50000-ka-3-percent-byaj-kaise-nikale/" style="text-decoration:none;color:inherit">50,000 का 3 प्रतिशत ब्याज कैसे निकालें?</a></h3><p>सैकड़ा ब्याज और तारीख के हिसाब से सही जोड़ समझें।</p></article>
+      <article class="card"><h3><a href="../blog/bina-internet-udhar-ka-hisab/" style="text-decoration:none;color:inherit">बिना इंटरनेट के उधार का हिसाब कैसे रखें?</a></h3><p>ऑफलाइन रिकॉर्ड और सुरक्षित बैकअप क्यों जरूरी है।</p></article>
+    </div>
+  </div>
 </section>
 </main>
 <footer class="site-footer">
-<div class="wrap">
-<div class="footer-grid">
-<div>
-<strong>ब्याज डायरी</strong>
-<p>अपने दिए पैसे का निजी हिसाब। यह लोन नहीं देता और पैसे ट्रांसफर नहीं करता।</p>
-</div>
-<div>
-<a href="./">होम</a>
-<a href="about.html">परिचय</a>
-<a href="contact.html">संपर्क</a>
-</div>
-<div>
-<a href="privacy.html">गोपनीयता</a>
-<a href="terms.html">नियम</a>
-</div>
-</div>
-<p class="footer-copy">इस वेबसाइट की स्क्रीन पर नमूना हिसाब है।</p>
-</div>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong>ब्याज डायरी (Byaj Diary)</strong>
+        <p>अपना पैसा उधार देने वालों के लिए निजी ऑफलाइन रिकॉर्ड-कीपिंग और ब्याज डायरी। यह लोन नहीं देती और पैसे ट्रांसफर नहीं करती।</p>
+        <p>Every Loan. Every Interest. One Diary. · हर उधार, हर ब्याज, पूरा हिसाब।</p>
+      </div>
+      <div>
+        <span class="footer-col-title">कैलकुलेटर टूल</span>
+        <a href="../byaj-calculator/">Byaj Calculator</a>
+        <a href="../monthly-interest-calculator/">Monthly Interest Calculator</a>
+        <a href="../simple-interest-calculator/">Simple Interest Calculator</a>
+        <a href="../fixed-interest-calculator/">Fixed Interest Calculator</a>
+        <a href="../interest-calculator-by-date/">Date-Based Interest Calculator</a>
+      </div>
+      <div>
+        <span class="footer-col-title">ऐप और जानकारी</span>
+        <a href="../udhar-khata-app/">Udhar Khata App</a>
+        <a href="../loan-management-app/">Loan Management App</a>
+        <a href="../interest-ledger-app/">Interest Ledger App</a>
+        <a href="../hi/features/">Features</a>
+        <a href="../blog/">Blog &amp; Guides</a>
+        <a href="../hi/faq/">FAQ</a>
+        <a href="../hi/download/">Download (Coming Soon)</a>
+      </div>
+      <div>
+        <span class="footer-col-title">कानूनी और भाषाएं</span>
+        <a href="../hi/about/">About Us</a>
+        <a href="../hi/contact/">Contact Us</a>
+        <a href="../hi/privacy-policy/">Privacy Policy</a>
+        <a href="../hi/terms-and-conditions/">Terms &amp; Conditions</a>
+        <a href="../hi/refund-policy/">Refund Policy</a>
+        <a href="../">English</a>
+        <a href="../hi/">हिंदी (Hindi)</a>
+        <a href="../mr/">मराठी (Marathi)</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Byaj Diary (com.byaj.diary). All calculators run locally in your browser; zero financial inputs are stored or sent. App screens show sample records, not real borrowers.</p>
+  </div>
 </footer>
-<script defer src="../js/site.js?v=seo1"></script>
+<script defer src="../js/site.min.js?v=2"></script>
+<script defer src="../js/calculators.min.js?v=2"></script>
 </body>
 </html>

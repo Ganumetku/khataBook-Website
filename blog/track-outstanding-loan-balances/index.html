@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>How to Track Outstanding Loan Balances &amp; Pending Monthly Dues | Byaj Diary</title>
+  <meta content="Learn how to track outstanding principal, completed due interest, running partial-month interest, and chronological payment allocation cleanly." name="description"/>
+  <meta content="index, follow, max-image-preview:large" name="robots"/>
+  <meta content="#086B65" name="theme-color"/>
+  <link href="https://byajdiary.in/blog/track-outstanding-loan-balances/" rel="canonical"/>
+  <link href="https://byajdiary.in/blog/track-outstanding-loan-balances/" hreflang="en" rel="alternate"/>
+  <link href="https://byajdiary.in/blog/track-outstanding-loan-balances/" hreflang="x-default" rel="alternate"/>
+  <meta content="article" property="og:type"/>
+  <meta content="Byaj Diary" property="og:site_name"/>
+  <meta content="en_IN" property="og:locale"/>
+  <meta content="How to Track Outstanding Loan Balances &amp; Pending Monthly Dues | Byaj Diary" property="og:title"/>
+  <meta content="Learn how to track outstanding principal, completed due interest, running partial-month interest, and chronological payment allocation cleanly." property="og:description"/>
+  <meta content="https://byajdiary.in/blog/track-outstanding-loan-balances/" property="og:url"/>
+  <meta content="https://byajdiary.in/images/og-cover.png" property="og:image"/>
+  <meta content="1200" property="og:image:width"/>
+  <meta content="630" property="og:image:height"/>
+  <meta content="Byaj Diary offline Android loan ledger and interest calculator" property="og:image:alt"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="How to Track Outstanding Loan Balances &amp; Pending Monthly Dues | Byaj Diary" name="twitter:title"/>
+  <meta content="Learn how to track outstanding principal, completed due interest, running partial-month interest, and chronological payment allocation cleanly." name="twitter:description"/>
+  <meta content="https://byajdiary.in/images/og-cover.png" name="twitter:image"/>
+  <link href="../../images/logo.png" rel="icon"/>
+  <link href="../../images/logo.png" rel="apple-touch-icon"/>
+  <style>:root{--brand:#086b65;--brand-deep:#054945;--brand-light:#0f8a82;--tint:#e2f2f0;--amber:#ffb92e;--paper:#f5f7fc;--cream:#fbf8f3;--ink:#232b3e;--muted:#525e6a;--line:#d6e2e0;--white:#fff;--shadow:0 18px 40px rgba(8,107,101,.1);--radius:18px}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font-family:Outfit,"Noto Sans Devanagari",sans-serif;font-size:17px;line-height:1.65}html[lang="hi"] body,html[lang="mr"] body{font-family:"Noto Sans Devanagari",Outfit,sans-serif;line-height:1.75}img{max-width:100%;height:auto;display:block}.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}.skip{position:absolute;left:12px;top:-48px}.site-header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.header-row{display:flex;align-items:center;gap:14px;min-height:74px}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:18px}.brand img{width:38px;height:38px;border-radius:10px}.nav{display:flex;gap:14px;margin-left:auto;align-items:center}.nav>a,.nav-drop-btn{color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap}.nav-group{position:relative}.nav-submenu{display:none}.lang-switch{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:var(--white);padding:2px;gap:2px}.lang-switch a{color:var(--ink);text-decoration:none;font-size:13px;padding:4px 9px;border-radius:999px}.lang-switch a[aria-current="true"]{background:var(--brand);color:var(--white)}.menu-btn{display:none;margin-left:auto;border:1px solid var(--line);background:var(--white);color:var(--brand);border-radius:999px;padding:6px 12px}.hero{background:radial-gradient(circle at 88% 12%,rgba(255,185,46,.18),transparent 28%),linear-gradient(180deg,#ebf5f4 0%,var(--paper) 100%);padding:52px 0 32px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:36px;align-items:center}.kicker{display:inline-flex;margin:0 0 14px;padding:6px 12px;border-radius:999px;background:var(--white);color:var(--brand);font-size:13px;font-weight:600}.hero h1{margin:0 0 12px;font-size:clamp(32px,4.1vw,50px);line-height:1.14;font-weight:600}.hero-tagline{margin:0 0 16px;font-size:18px;font-weight:600;color:var(--brand)}.hero p{margin:0 0 14px;max-width:39em;color:#36424d}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.hero-stage{position:relative;min-height:500px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.phones{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:14px;z-index:1}.phone{width:228px;padding:4px;border-radius:24px;background:#1c1f24}.phone img{border-radius:20px;width:100%}.phone.side{width:188px;margin-bottom:36px}.sample-chip{margin:14px 0 0;background:var(--white);color:var(--brand);border-radius:12px;padding:8px 12px;font-size:13px;font-weight:600}.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}.fact{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px 16px}.page-head{background:linear-gradient(180deg,#ebf5f4 0%,var(--white) 100%);border-bottom:1px solid var(--line);padding:36px 0 28px}.page-head h1{margin:0 0 12px;font-size:clamp(28px,3.4vw,38px);line-height:1.2;font-weight:600}.page-head p{margin:6px 0 0;color:var(--muted);max-width:46em}.crumbs{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;margin:0 0 12px;padding:0;list-style:none}.blog-tag{display:inline-block;padding:3px 9px;border-radius:999px;background:var(--tint);color:var(--brand);font-size:12px;font-weight:600}.article{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.article-inner{width:min(780px,calc(100% - 40px));margin:0 auto;padding:56px 0}.article h2{font-size:28px;margin:0 0 14px}.article h3{font-size:21px;margin:28px 0 8px}.article p,.article li{margin:0 0 12px}.article ul,.article ol{padding-left:1.25em}.article-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--muted);margin-top:10px}.legal{width:min(820px,calc(100% - 40px));margin:0 auto;padding:36px 0 64px}.formula-box{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:18px 0}.formula-box code{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;color:var(--brand-deep);background:var(--paper);padding:10px 12px;border-radius:8px;margin-top:8px;overflow-x:auto}.table-scroll{overflow-x:auto;margin-top:10px}.info-table{width:100%;border-collapse:collapse;font-size:14px}.info-table th,.info-table td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}.info-table th{color:var(--brand-deep);background:#f1f7f6;font-weight:600}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:12px 18px;border-radius:999px;border:1px solid transparent;font-weight:600;font-size:15px}.btn-brand{background:var(--brand);color:var(--white)}.btn-line{background:transparent;color:var(--brand);border-color:#a9cbc7}.btn-sm{padding:8px 14px;font-size:14px}.nav a.nav-download{padding:8px 14px;font-size:14px}@media(max-width:980px){.facts{grid-template-columns:1fr 1fr}}@media(max-width:860px){.hero{padding-top:34px}.hero-grid{grid-template-columns:1fr}.hero-stage{min-height:0;margin-top:12px}.phone.side{display:none}.menu-btn{display:inline-block}.nav{display:none}.facts{grid-template-columns:1fr}}</style>
+  <link href="../../css/site.min.css?v=2" media="print" onload="this.media='all'" rel="stylesheet"/>
+  <noscript><link href="../../css/site.min.css?v=2" rel="stylesheet"/></noscript>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://byajdiary.in/#organization",
+      "name": "Byaj Diary",
+      "alternateName": [
+        "ब्याज डायरी",
+        "व्याज डायरी"
+      ],
+      "url": "https://byajdiary.in/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://byajdiary.in/images/logo.png",
+        "width": 192,
+        "height": 192
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://byajdiary.in/#website",
+      "url": "https://byajdiary.in/",
+      "name": "Byaj Diary",
+      "alternateName": "ब्याज डायरी",
+      "publisher": {
+        "@id": "https://byajdiary.in/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "hi",
+        "mr"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://byajdiary.in/blog/track-outstanding-loan-balances/#article",
+      "headline": "How to Track Outstanding Loan Balances & Pending Dues",
+      "description": "Learn how to track outstanding principal, completed due interest, running partial-month interest, and chronological payment allocation cleanly.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@type": "Organization",
+        "name": "Byaj Diary Editorial Team"
+      },
+      "publisher": {
+        "@id": "https://byajdiary.in/#organization"
+      },
+      "image": "https://byajdiary.in/images/og-cover.png",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://byajdiary.in/blog/track-outstanding-loan-balances/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://byajdiary.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://byajdiary.in/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Track Outstanding Loan Balances & Pending Dues",
+          "item": "https://byajdiary.in/blog/track-outstanding-loan-balances/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page-type="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../../">
+      <img alt="Byaj Diary Logo" height="38" src="../../images/logo.png" width="38"/>
+      <span>Byaj Diary</span>
+    </a>
+    <button aria-expanded="false" class="menu-btn" data-menu="" type="button">Menu</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../../">Home</a>
+      <div class="nav-group">
+        <button aria-expanded="false" class="nav-drop-btn" data-dropdown-btn="" type="button">Calculators</button>
+        <div class="nav-submenu">
+          <a href="../../byaj-calculator/">Byaj Calculator (All-in-One)</a>
+          <a href="../../monthly-interest-calculator/">Monthly Interest Calculator</a>
+          <a href="../../simple-interest-calculator/">Simple Interest Calculator</a>
+          <a href="../../fixed-interest-calculator/">Fixed Interest Calculator</a>
+          <a href="../../interest-calculator-by-date/">Date-Based Interest Calculator</a>
+        </div>
+      </div>
+      <a href="../../features/">Features</a>
+      <a href="../../blog/">Blog</a>
+      <a href="../../faq/">FAQ</a>
+      <a href="../../about/">About</a>
+      <a class="btn btn-brand nav-download" href="../../download/">Download</a>
+      <div class="lang-switch" aria-label="Language switcher">
+        <a href="../../blog/track-outstanding-loan-balances/" hreflang="en" lang="en" aria-current="true">EN</a>
+        <a href="../../hi/" hreflang="hi" lang="hi">हिंदी</a>
+        <a href="../../mr/" hreflang="mr" lang="mr">मराठी</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="page-head">
+  <div class="wrap">
+    <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../blog/">Blog</a></li><li aria-current="page">How to Track Outstanding Loan Balances &amp; Pending Dues</li></ol></nav>
+    <span class="blog-tag">English Guide</span>
+    <h1>How to Track Outstanding Loan Balances & Pending Dues</h1>
+    <div class="article-meta"><span>By Byaj Diary Editorial Team · Published & Updated: 30 December 2026</span></div>
+  </div>
+</div>
+<article class="article">
+  <div class="article-inner">
+    <p>At any given date, an active personal loan has three distinct balances that every lender needs to know:</p>
+<ol>
+  <li><strong>Outstanding Principal:</strong> Original loan + top-ups − principal repayments made up to today.</li>
+  <li><strong>Pending (Overdue) Interest:</strong> Total interest of completed monthly cycles whose due dates have passed, minus total interest payments received so far.</li>
+  <li><strong>Running (Not-Yet-Due) Interest:</strong> Interest accruing inside the current ongoing month prior to the next due date.</li>
+</ol>
+<h2>How Byaj Diary Keeps This Automatic</h2>
+<p>In Byaj Diary, the Home dashboard highlights <em>Due this month</em>, <em>Pending interest</em>, and <em>Principal outstanding</em> separately, while Collections divides parties cleanly into <em>Pending</em> and <em>Upcoming</em>.</p>
+    <div class="hero-actions" style="margin-top: 24px;">
+      <a class="btn btn-brand" href="../../interest-calculator-by-date/">Calculate Accrued & Due Interest by Date</a>
+      <a class="btn btn-line" href="../../interest-ledger-app/">Explore Collections & Pending Lists</a>
+    </div>
+    <div class="author-box">
+      <strong>Publisher:</strong> Byaj Diary Editorial Team (<code>byajdiary.in</code>). Calculation examples follow standard Indian Simple Interest conventions and Byaj Diary's period-weighted monthly interest rules.
+    </div>
+    <aside class="disclaimer-box" role="note"><strong>Financial Disclaimer:</strong> Byaj Diary is a financial record-keeping and interest calculation tool. It does not provide loans, facilitate lending, process loan repayments, or offer financial advice. Calculator results are based on user-provided information and the stated calculation assumptions.</aside>
+  </div>
+</article>
+<section class="download-band" id="download">
+  <div class="wrap download-card">
+    <span class="status-pill">Coming Soon on Google Play</span>
+    <h2>Manage Your Byaj &amp; Udhar Records Offline</h2>
+    <p>Calculate your interest online for free. Use Byaj Diary to maintain your complete loan, monthly interest, and repayment records offline on Android. The Google Play listing (<code>com.byaj.diary</code>) is currently being prepared and is not yet publicly published.</p>
+    <div class="hero-actions">
+      <a class="btn btn-brand" data-download-btn="" href="../../download/">Android App — Coming Soon</a>
+      <a class="btn btn-line" href="../../features/">Explore App Features</a>
+    </div>
+    <p class="download-feedback" data-download-feedback="" hidden=""></p>
+    <p class="store-meta">Android Package: <code>com.byaj.diary</code> · App Languages: English &amp; Hindi · Initial Release: Free</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong>Byaj Diary</strong>
+        <p>An offline loan and interest record management app for Indian users. Byaj Diary does not provide loans, facilitate lending, or process payments.</p>
+        <p>Every Loan. Every Interest. One Diary. · हर उधार, हर ब्याज, पूरा हिसाब।</p>
+      </div>
+      <div>
+        <span class="footer-col-title">Free Calculators</span>
+        <a href="../../byaj-calculator/">Byaj Calculator</a>
+        <a href="../../monthly-interest-calculator/">Monthly Interest Calculator</a>
+        <a href="../../simple-interest-calculator/">Simple Interest Calculator</a>
+        <a href="../../fixed-interest-calculator/">Fixed Interest Calculator</a>
+        <a href="../../interest-calculator-by-date/">Date-Based Interest Calculator</a>
+      </div>
+      <div>
+        <span class="footer-col-title">App &amp; Guides</span>
+        <a href="../../udhar-khata-app/">Udhar Khata App</a>
+        <a href="../../loan-management-app/">Loan Management App</a>
+        <a href="../../interest-ledger-app/">Interest Ledger App</a>
+        <a href="../../features/">Features</a>
+        <a href="../../blog/">Blog &amp; Guides</a>
+        <a href="../../faq/">FAQ</a>
+        <a href="../../download/">Download (Coming Soon)</a>
+      </div>
+      <div>
+        <span class="footer-col-title">Company &amp; Legal</span>
+        <a href="../../about/">About Us</a>
+        <a href="../../contact/">Contact Us</a>
+        <a href="../../privacy-policy/">Privacy Policy</a>
+        <a href="../../terms-and-conditions/">Terms &amp; Conditions</a>
+        <a href="../../refund-policy/">Refund Policy</a>
+        <a href="../../">English</a>
+        <a href="../../hi/">हिंदी (Hindi)</a>
+        <a href="../../mr/">मराठी (Marathi)</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Byaj Diary (com.byaj.diary). All calculators run locally in your browser; zero financial inputs are stored or sent. App screens show sample records, not real borrowers.</p>
+  </div>
+</footer>
+<script defer src="../../js/site.min.js?v=2"></script>
+</body>
+</html>

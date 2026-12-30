@@ -1,0 +1,17 @@
+# Local OS and editor artifacts
+.DS_Store
+*.code-workspace
+.vscode/
+.idea/
+
+# Build output and dependencies
+dist/
+node_modules/
+
+# Environment, credentials, and logs
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.log
