@@ -17,7 +17,7 @@ function walk(dir, out = []) {
   return out;
 }
 
-test("Production build script generates clean dist/ excluding dev, test, and local workspace files", () => {
+test("Production build script generates clean cPanel dist/ excluding dev, test, and local workspace files", () => {
   execFileSync("node", ["scripts/build-dist.mjs"], { cwd: ROOT, stdio: "pipe" });
 
   const allFiles = walk(DIST).map((f) => path.relative(DIST, f));
@@ -28,12 +28,12 @@ test("Production build script generates clean dist/ excluding dev, test, and loc
     assert.ok(!rel.startsWith("scripts/"), `Leaked script file in dist: ${rel}`);
     assert.ok(!rel.includes(".code-workspace"), `Leaked workspace file in dist: ${rel}`);
     assert.ok(!rel.includes(".env"), `Leaked env file in dist: ${rel}`);
-    assert.ok(!rel.endsWith(".jks"), `Leaked keystore in dist: ${rel}`);
-    assert.ok(rel !== "package.json" && rel !== "wrangler.toml", `Leaked config file in dist: ${rel}`);
+    assert.ok(!rel.endsWith(".jks") && !rel.endsWith(".zip"), `Leaked non-web file in dist: ${rel}`);
+    assert.ok(rel !== "package.json" && rel !== "wrangler.toml" && rel !== "_headers" && rel !== "_redirects", `Leaked config file in dist: ${rel}`);
     assert.ok(rel !== "css/site.css" && rel !== "js/site.js" && rel !== "js/calculators.js", `Unminified asset in dist: ${rel}`);
   }
 
-  // Verify all 50 canonical URLs + 404 + SEO/CF configs are present
+  // Verify all 50 canonical URLs + 404 + SEO/cPanel configs are present
   const xml = fs.readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
   const locs = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
   assert.equal(locs.length, 50);
@@ -42,7 +42,7 @@ test("Production build script generates clean dist/ excluding dev, test, and loc
     const target = relDir ? path.join(DIST, relDir, "index.html") : path.join(DIST, "index.html");
     assert.ok(fs.existsSync(target), `Missing canonical page in dist/: ${loc}`);
   }
-  for (const reqFile of ["404.html", "robots.txt", "sitemap.xml", "_headers", "_redirects"]) {
+  for (const reqFile of ["404.html", "robots.txt", "sitemap.xml", ".htaccess"]) {
     assert.ok(fs.existsSync(path.join(DIST, reqFile)), `Missing ${reqFile} in dist/`);
   }
 
@@ -68,32 +68,26 @@ test("Production build script generates clean dist/ excluding dev, test, and loc
   }
 });
 
-test("_headers and _redirects conform to Cloudflare Pages rules", () => {
-  const headers = fs.readFileSync(path.join(DIST, "_headers"), "utf8");
-  assert.match(headers, /https:\/\/:project\.pages\.dev\/\*/);
-  assert.match(headers, /X-Robots-Tag:\s*noindex,\s*nofollow/);
-  assert.match(headers, /X-Content-Type-Options:\s*nosniff/);
-  assert.match(headers, /X-Frame-Options:\s*DENY/);
-
-  const redirects = fs.readFileSync(path.join(DIST, "_redirects"), "utf8");
-  const lines = redirects
-    .split("\n")
-    .map((l) => l.trim())
-    .filter((l) => l && !l.startsWith("#"));
-  assert.ok(lines.length >= 16);
+test(".htaccess includes AutoSSL exclusion, HTTPS/www redirects, legacy .html 301s, 404, and security headers", () => {
+  const ht = fs.readFileSync(path.join(DIST, ".htaccess"), "utf8");
+  assert.match(ht, /ErrorDocument 404 \/404\.html/);
+  assert.match(ht, /Options -Indexes/);
+  assert.match(ht, /\\\.well-known\//);
+  assert.match(ht, /RewriteCond %\{HTTPS\} !=on/);
+  assert.match(ht, /RewriteCond %\{HTTP_HOST\} \^www\\\.byajdiary\\\.in\$/);
+  assert.match(ht, /X-Frame-Options "DENY"/);
+  assert.match(ht, /X-Content-Type-Options "nosniff"/);
 
   const xml = fs.readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
   const locs = new Set([...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]));
 
-  for (const line of lines) {
-    const parts = line.split(/\s+/);
-    assert.equal(parts.length, 3, `Invalid redirect rule syntax: ${line}`);
-    assert.equal(parts[2], "301", `Expected 301 redirect: ${line}`);
-    assert.ok(locs.has(BASE_URL + parts[1]), `Redirect target not a canonical URL in sitemap: ${parts[1]}`);
-    // Ensure static legacy .html file is NOT in dist/ so _redirects cleanly owns it
-    const sourceRel = parts[0].replace(/^\//, "");
-    if (sourceRel.endsWith(".html")) {
-      assert.ok(!fs.existsSync(path.join(DIST, sourceRel)), `Legacy stub ${sourceRel} should not exist in dist/`);
-    }
+  const redirectLines = [...ht.matchAll(/^  RewriteRule \S+ (https:\/\/byajdiary\.in\/\S*) \[R=301,L\]$/gm)];
+  assert.ok(redirectLines.length >= 15);
+  for (const m of redirectLines) {
+    assert.ok(locs.has(m[1]), `Legacy redirect target not in sitemap.xml: ${m[1]}`);
+  }
+
+  for (const legacy of ["about.html", "contact.html", "privacy.html", "terms.html", "hi/about.html", "hi/contact.html", "hi/privacy.html", "hi/terms.html"]) {
+    assert.ok(!fs.existsSync(path.join(DIST, legacy)), `Legacy stub ${legacy} should not exist in dist/`);
   }
 });

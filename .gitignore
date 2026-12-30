@@ -4,8 +4,9 @@
 .vscode/
 .idea/
 
-# Build output and dependencies
+# Build output, archives, and dependencies
 dist/
+*.zip
 node_modules/
 
 # Environment, credentials, and logs

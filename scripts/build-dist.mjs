@@ -31,8 +31,8 @@ function copyDirFiltered(relDir, allowedExts) {
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
 
-// 1. Copy root control, SEO, and Cloudflare Pages config files
-for (const f of ["index.html", "404.html", "robots.txt", "sitemap.xml", "_headers", "_redirects"]) {
+// 1. Copy root control, SEO, and cPanel Apache/LiteSpeed config files
+for (const f of ["index.html", "404.html", "robots.txt", "sitemap.xml", ".htaccess"]) {
   copyFileClean(f);
 }
 
@@ -58,4 +58,4 @@ copyFileClean("images/logo.png");
 copyFileClean("images/og-cover.png");
 copyDirFiltered("images/screens", new Set([".png", ".webp"]));
 
-console.log(`Prepared clean dist/ output: ${pageCount} canonical pages + Cloudflare Pages configs.`);
+console.log(`Prepared clean cPanel dist/ output: ${pageCount} canonical pages + .htaccess.`);
